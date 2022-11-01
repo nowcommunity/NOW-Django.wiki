@@ -28,6 +28,8 @@
 
 ### Instructions
 - [[Browsing Lists|browsing-lists]]
+- [[Browsing Details|browsing-details]]
+- [[Export and Maps|export-and-maps]]
 
 ##### [Return to Index](#index)
 
