@@ -10,9 +10,6 @@
   - [General documentation](#general-documentation)
   - [Data Conventions](#data-conventions)
   - [Instructions](#instructions)
-- [Features](#features)
-  - [Debug Tools](#debug-tools)
-  - [Images](#images)
 
 ----
 
@@ -20,8 +17,8 @@
 
 ### General documentation
 
-- [[FAQ (Frequently Asked Questions)|https://github.com/ocornut/imgui/blob/master/docs/FAQ.md]] (docs/FAQ.md)
-- [Homepage Readme](https://github.com/ocornut/imgui/blob/master/docs/README.md) (docs/README.md)
+- [[FAQ (Frequently Asked Questions)|faq]] (docs/FAQ.md)
+- [Homepage Readme](https://github.com/nowcommunity/NOW#readme)
 
 ### Data Conventions
 - [[Background|Background]]
