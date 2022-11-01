@@ -29,3 +29,4 @@ The navigation bar appears in the left window next to the Locality, Species and 
         </tr>
     </tbody>
 </table>
+
