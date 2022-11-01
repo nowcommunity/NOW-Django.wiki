@@ -32,15 +32,3 @@
 - [[Export and Maps|export-and-maps]]
 
 ##### [Return to Index](#index)
-
-# Features
-
-### Debug Tools
-
-- See [[Debug Tools|Debug-Tools]] wiki page explaining `ShowMetricsWindow()`, `ShowDebugLogWindow()`, `ShowStackToolWindow()`, Item Picker..
-
-### Images
-
-- Tutorial: [[Image Loading and Displaying Examples|Image-Loading-and-Displaying-Examples]] (helpful if you are confused about `ImTextureID`).
-
-##### [Return to Index](#index)
