@@ -17,7 +17,7 @@
 
 ### General documentation
 
-- [[FAQ (Frequently Asked Questions)|faq]] (docs/FAQ.md)
+- [[FAQ (Frequently Asked Questions)|faq]]
 - [Homepage Readme](https://github.com/nowcommunity/NOW#readme)
 
 ### Data Conventions
