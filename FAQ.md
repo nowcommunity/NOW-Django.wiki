@@ -55,7 +55,7 @@ A: Because NOW is a community working on mammals. The database is not a stand-al
 ### NOW is compiled from many data sources of different quality; is it accurate?
 A: Just like any individual dataset compiled by any researcher, NOW most certainly contains inaccuracies and uncertainties. The data in the NOW database are coordinated with an emphasis on consistency, meaning that the final say on the presence or absence of species or other characteristics is up to the coordinator responsible for that particular group or region. Rather than presenting a collection of many available opinions, now presents interpretations of experts. In some ways, the treatment is similar to that of scientific committees such as the International Commission on Stratigraphy overseeing the International Chronostratigraphic Chart.
 
-Q: Why should I use NOW?
+### Why should I use NOW?
 A: You are most welcome to use any source on the internet. What is special about NOW is that it contains information about the traits and properties of the taxa, their occurrences and the localities at which they occur. NOW aims at being consistent in this. That is why we have coordinators with full rights to decide issues of taxonomy and stratigraphy, for example. Of course, and even with complete formal consistency, a residual of underlying disorder and inconsistency will always remain.
 
 ## Data content:
@@ -69,7 +69,7 @@ A: Wonderful! This is one important way in which the database can grow and devel
 ### I found/published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?
 A: You are most welcome to add data. Please get in touch with the database curator Kari Lintulaakso who will guide you to the right person through the process.
 
-Q: Can I report data based on my own observations of museum specimens?
+### Can I report data based on my own observations of museum specimens?
 A: Yes, please do! The database is referenced, and each update must have an associated reference. The primary practice is to reference publications, but professional personal communications and observations are also acceptable as references. All of that must be properly referenced and tractable, for example by DOI.
 
 ## Localities:
