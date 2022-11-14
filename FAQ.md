@@ -16,7 +16,7 @@
 
 - [Q: I found an error in the database, what can I do?](#i-found-an-error-in-the-database-what-can-i-do)
 
-- [Q: I found/published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?](#i-found-published-a-new-paper-describing-the-fauna-of-locality-x-i-would-like-the-database-to-reflect-that-what-can-I-do)
+- [Q: I found/published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?](#i-found-published-a-new-paper-describing-the-fauna-of-locality-x-i-would-like-the-database-to-reflect-that-what-can-i-do)
 
 - [Q: Can I report data based on my own observations of museum specimens?](#can-i-report-data-based-on-my-own-observations-of-museum-specimens)
 
