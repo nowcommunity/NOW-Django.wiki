@@ -16,7 +16,7 @@
 
 - [Q: I found an error in the database, what can I do?](#i-found-an-error-in-the-database-what-can-i-do)
 
-- [Q: I found/published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?](#i-found-published-a-new-paper-describing-the-fauna-of-locality-x-i-would-like-the-database-to-reflect-that-what-can-i-do)
+- [Q: I found or published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?](#i-found-or-published-a-new-paper-describing-the-fauna-of-locality-x-i-would-like-the-database-to-reflect-that-what-can-i-do)
 
 - [Q: Can I report data based on my own observations of museum specimens?](#can-i-report-data-based-on-my-own-observations-of-museum-specimens)
 
@@ -66,7 +66,7 @@ A: No. Although NOW has very good coverage of many areas and intervals, it will 
 ### I found an error in the database, what can I do?
 A: Wonderful! This is one important way in which the database can grow and develop. The first step is to discuss it with the coordinator responsible for the respective group or region. Please get in touch with the database curator Kari Lintulaakso who will guide you to the right person or simply look at the [NOW Advisory Board](https://nowdatabase.org/now/faq/board.html) listing on the NOW web page and contact the appropriate coordinator directly. If the responsible coordinator agrees, you can make the update yourself or leave it for the responsible coordinator to make the update. To make updates yourself you will need an account, which will be provided for any updates cleared by the coordinator.
 
-### I found/published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?
+### I found or published a new paper describing the fauna of locality X, I would like the database to reflect that, what can I do?
 A: You are most welcome to add data. Please get in touch with the database curator Kari Lintulaakso who will guide you to the right person through the process.
 
 ### Can I report data based on my own observations of museum specimens?
