@@ -8,7 +8,7 @@
 
 - [Q: NOW is compiled from many data sources of different quality; is it accurate?](#now-is-compiled-from-many-data-sources-of-different-quality-is-it-accurate)
 
-- [Q: Why should I use NOW?](#why-should-i-use-NOW)
+- [Q: Why should I use NOW?](#why-should-i-use-now)
 
 ## Data content:
 
