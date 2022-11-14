@@ -1,0 +1,31 @@
+![NOW logo](https://nowdatabase.org/static/now/images/nowlogoTN.png)
+
+© Noira Martiskainen
+
+# Welcome to the NOW database wiki!
+
+# Index
+
+- [General](#general)
+  - [General documentation](#general-documentation)
+  - [Data Conventions](#data-conventions)
+  - [Instructions](#instructions)
+
+----
+
+# General
+
+### General documentation
+
+- [[FAQ (Frequently Asked Questions)|faq]]
+- [Homepage Readme](https://github.com/nowcommunity/NOW#readme)
+
+### Data Conventions
+- [[Background|Background]]
+
+### Instructions
+- [[Browsing Lists|browsing-lists]]
+- [[Browsing Details|browsing-details]]
+- [[Export and Maps|export-and-maps]]
+
+##### [Return to Index](#index)
