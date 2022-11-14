@@ -2,11 +2,11 @@
 
 ## General questions:
 
-- [Q: What is NOW used for?](#what-is-now-used-for?)
+- [Q: What is NOW used for?](#what-is-now-used-for)
 
-- [Q: Why are there only mammals in NOW?](#why-are-there-only-mammals-in-now?)
+- [Q: Why are there only mammals in NOW?](#why-are-there-only-mammals-in-now)
 
-- [Q: NOW is compiled from many data sources of different quality; is it accurate?](#now-is-compiled-from-many-data-sources-of-different-quality-is-it-accurate?)
+- [Q: NOW is compiled from many data sources of different quality; is it accurate?](#now-is-compiled-from-many-data-sources-of-different-quality-is-it-accurate)
 
 - [Q: Why should I use NOW?](#why-should-i-use-now)
 
