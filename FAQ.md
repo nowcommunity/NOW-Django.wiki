@@ -5,9 +5,9 @@
 
 
 
-- [Q: What is NOW used for?](#what-is-now-used-for?)
+- [Q: What is NOW used for?](#what-is-now-used-for)
 
-- [Q: Why are there only mammals in NOW?](#why-are-there-only-mammals-in-now?)
+- [Q: Why are there only mammals in NOW?](#why-are-there-only-mammals-in-now)
 
 
 ### What is NOW used for?
