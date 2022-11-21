@@ -7,7 +7,7 @@ The navigation bar appears in the left window next to the Locality, Species and 
 <table>
     <tbody>
         <tr>
-            <td rowspan=5><img title="a title" alt="Navigation Bar" src="https://nowdatabase.org/static/now/images/navbarLists.png"></td>
+            <td rowspan=5><img title="a title" alt="Navigation Bar" src="https://user-images.githubusercontent.com/19990676/203081555-e172169b-1d62-45f9-904a-7dbf437a2bf9.png"></td>
             <td rowspan=1><img title="a title" alt="Locality" src="https://nowdatabase.org/static/now/images/LocalityListBtn.png"></td>
             <td>goes to the Locality List.</td>
         </tr>
