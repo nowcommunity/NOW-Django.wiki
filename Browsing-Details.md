@@ -26,3 +26,32 @@ The navigation bar appears in the left window next to the Locality, Species and 
     </tbody>
 </table>
 Greyed-out buttons are not available when browsing without edit permissions.
+
+## Arrows
+The arrow buttons appear above the details window on all details pages.
+
+![Details page arrows](https://user-images.githubusercontent.com/19990676/203090563-a967ff2c-cc1c-41e4-92ea-cdffe014e59e.png)
+
+Within the different details pages, you can access your search history with the left-hand arrows. Next to these arrows,![Show history list](https://user-images.githubusercontent.com/19990676/203091087-8efd6d29-d076-4f53-90e8-5fb76c832b48.png) Show history button lets you see, and choose all your previous search results.
+
+Right-hand arrows let you navigate between the successive records of the found set (I< = first, < = previous, > = next, >I = last).
+
+## Locality
+Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
+
+![image](https://user-images.githubusercontent.com/19990676/203093651-0d3eeb2f-b3c1-4f7b-a804-2e4cfea79075.png)
+
+The top of the record displays the Locality ID, the locality name and the country. Below are the latitude and longitude in degrees, minutes and seconds, and the locality's age.
+
+The Locality has eleven tabs:
+Age
+Locality
+Species
+Lithology
+Taphonomy
+Climate
+Ecometrics
+Archaeology
+Museums
+Projects
+Updates
