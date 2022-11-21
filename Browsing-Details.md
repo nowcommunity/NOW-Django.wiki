@@ -7,7 +7,7 @@ The navigation bar appears in the left window next to the Locality, Species and 
 <table>
     <tbody>
         <tr>
-            <td rowspan=4><img title="Navigation Bar" alt="Navigation Bar" src="https://nowdatabase.org/static/now/images/navbarLists.png"></td>
+            <td rowspan=4><img title="Navigation Bar" alt="Navigation Bar" src="https://user-images.githubusercontent.com/19990676/203082989-e92ee319-f38c-4cc5-b7f2-692971b1e24a.png"></td>
             <td rowspan=1><img title="Locality" alt="Locality" src="https://user-images.githubusercontent.com/19990676/203082989-e92ee319-f38c-4cc5-b7f2-692971b1e24a.png"></td>
             <td>goes to the Locality Page.</td>
         </tr>
@@ -25,4 +25,4 @@ The navigation bar appears in the left window next to the Locality, Species and 
         </tr>
     </tbody>
 </table>
-Greyed out buttons are not available when browsing without edit permissions.
+Greyed-out buttons are not available when browsing without edit permissions.
