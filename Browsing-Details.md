@@ -64,13 +64,57 @@ Locality [name](#name), [country](#country), [coordinates](#coordinates), and [a
 The **Age** tab contains information on [Age](#age), [Lithostratigraphy](#lithostratigraphy), [Sample Unit](#sample-unit), and [Basin information](#basin-information).
 
 ### Age
-The age of the locality with the highest degree of accuracy possible. Time units (MN, Nalma, etc) can also be used and can be searched for within the system. Please avoid inappropriate use of time units, e.g. NALMA or MN units for Chinese localities, and instead use actual age or regional mammal stages. If you are uncertain of the best approach for your locality, please contact the appropriate stratigraphic coordinator or the main coordinator. 
-* Maximum Age must be a positive real value.
-* Minimum Age must be a positive real value.
-* Basis for Age: Absolute for the minimum row must be set.
-* Basis for Age: Absolute for the maximum row must be set.
-* Basis for Age: Time Unit for the minimum row must be selected.
-* Basis for Age: Time Unit for the maximum row must be selected.
+* Dating Method
+
+In order to provide the proper checks for internal consistency, the data-entry program must know what the basic method(s) were that the researcher used to assign the dates to the locality. There are three choices:
+* Basis for Age
+
+The specific basis for an age assignment.
+* Fraction of Age
+
+When a (non-absolute) time unit is specified in either of the Basis for Age fields (which see), it may be useful to specify only a fraction of the time represented by the time unit as the age range of the locality. In this way, for example, one can specify "Late Maestrichtian," "Middle Triassic," and so forth. However, this field can also be used more flexibly, to divide any time unit into up to 9999 segments and refer to any one individually.
+* Minimum Age
+
+The minimum (= youngest) age that the locality is thought to possess, in millions of years before the present (Ma). Absolute ages are usually expressed as a value +/- an error term; use (value - error term) for Minimum Age. The computer supplies numerical ages automatically for non-absolute ages (see Locality Ages in the Overview; Basis for Age, Fraction of Age, Maximum Age). It is legal for the Minimum Age to be equal to the Maximum Age, but this implies that the age of the locality is known exactly.
+* Maximum Age
+
+The maximum (= oldest) age that the locality is thought to possess, in millions of years before the present (Ma). Absolute ages are usually expressed as a value +/- an error term; use (value + error-term) for Maximum Age. The computer supplies numerical ages automatically for non-absolute ages (see Locality Ages in the Overview; Basis for Age, Fraction of Age, Minimum Age). It is legal for the Maximum Age to be equal to the Minimum Age, but this implies that the age of the locality is known exactly.
+* Chronostratigraphic Age 
+
+A chronostratigraphic unit, chron, biozone, biostratigraphic unit, etc., to which the locality can be assigned. This term may be identical to a time-unit Bfa field entry, but this field is independent of any of the age fields. Thus, one may record here a time-unit assignment (such as a Land Mammal Age) for a locality that is actually dated using radiometric dates, a floral or faunal affiliation, or an important chronostratigraphic or biostratigraphic correlate that is reflected in neither the age information or the stratigraphic information.
+* Age Comment
+
+A field for a comment on the age assignment of the locality, including information relevant to the Dating Method, Bfa, Frac, and Chronostratigraphic Age fields.
+
+### Lithostratigraphy
+* Group
+
+The name of the stratigraphic group in which the locality is found. Group, as used here, is the highest of the hierarchical stratigraphic terms: group, formation, member, bed. It should be used flexibly to include appropriate designations for the locality. For example "Newark Supergroup" belongs here, though technically of a higher hierarchical level, because it is more informative than the less well-known corresponding group names.
+* Formation
+
+The name of the stratigraphic formation in which the locality is found. "Formation" is the second in the series of hierarchical stratigraphic terms employed here: Group, Formation, Member, Bed. Do not include the word "Formation" as part of the name.
+* Member
+
+The name of the member of a formation in which the locality is found. "Member" is the third in the series of hierarchical stratigraphic terms employed here: Group, Formation, Member, Bed. Do not include the word "Member" as part of the name.
+* Bed
+
+In the description of the stratigraphic data for the locality, the stratigraphy name of the bed in which the fossils are found. This is the lowest category in the sequence Group, Formation, Member, Bed. As in the case of the others, the term can be interpreted broadly, in order to accommodate designations for lowest-order local stratigraphic units, whether they are formally designated "beds" or not.
+
+### Sample Unit
+* Datum Plane
+
+Some localities can be placed in measured sections, their position being expressed as a certain number of meters from a particular datum plane. This field is to contain a short description of that datum plane, in order to interpret the values in the Top of Sample and Bottom of Sample fields.
+* Top of Sample Unit (m)
+
+The distance, in meters, from the Datum Plane (which see) to the Top of the fossil sample unit. It may be positive (up) or negative (down) from the datum plane. It is assumed that the fossil deposit will exhibit some thickness; thus this field in concert with the Bottom of Sample Unit field can indicate the thickness of the unit. The Top of Sample Unit may equal the Bottom of Sample Unit if the thickness is negligible in relation to the section, or is unknown or otherwise not recorded.
+* Bottom of Sample Unit (m)
+
+The distance, in meters, from the Datum Plane (which see) to the bottom of the fossil sample unit. It may be positive (up) or negative (down) from the datum plane. It is assumed that the fossil deposit will exhibit some thickness; thus this field in concert with the Top of Sample Unit field can indicate the thickness of the unit. The Bottom of Sample Unit may equal the Top of Sample Unit if the thickness is negligible in relation to the whole section, or is unknown or otherwise not recorded.
+
+### Basin information
+* Basin
+
+* Subbasin
 
 ## Locality Locality
 The **Locality** tab contains information on [Name](#name), [Latitude & Longitude](#latitude-&-longitude), [Locality](#locality), [Synonyms](#synonyms), and [Status](#status).
