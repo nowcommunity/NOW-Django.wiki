@@ -56,35 +56,76 @@ The Locality has eleven tabs:
 [Projects](#locality-projects), and 
 [Updates](#locality-updates).
 
-**Click on the tab title to view the tab.**
+## Obligatory information
+
+Locality [name](#name), [country](#country), [coordinates](#coordinates), and [age](#age) are minimum requirements when entering a new locality into NOW.
 
 ## Locality Age
-The **Age** tab contains information on Age, Lithostratigraphy, Sample Unit and Basin.
+The **Age** tab contains information on [Age](#age), [Lithostratigraphy](#lithostratigraphy), [Sample Unit](#sample-unit), and [Basin information](#basin-information).
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### Age
+The age of the locality with the highest degree of accuracy possible. Time units (MN, Nalma, etc) can also be used and can be searched for within the system. Please avoid inappropriate use of time units, e.g. NALMA or MN units for Chinese localities, and instead use actual age or regional mammal stages. If you are uncertain of the best approach for your locality, please contact the appropriate stratigraphic coordinator or the main coordinator. 
+* Maximum Age must be a positive real value.
+* Minimum Age must be a positive real value.
+* Basis for Age: Absolute for the minimum row must be set.
+* Basis for Age: Absolute for the maximum row must be set.
+* Basis for Age: Time Unit for the minimum row must be selected.
+* Basis for Age: Time Unit for the maximum row must be selected.
 
 ## Locality Locality
-The **Locality** tab contains information on Name, Latitude & Longitude, Locality, Synonyms and Status.
+The **Locality** tab contains information on [Name](#name), [Latitude & Longitude](#latitude-&-longitude), [Locality](#locality), [Synonyms](#synonyms), and [Status](#status).
+### Name
+The name of a locality and known synonyms. The design of the database allows a locality to be searched for under any of its known names. The primary locality name must be unique, but a synonym may be used for multiple localities.
+### Country
+Country must be selected from the provided dropdown
+### Coordinates
+Latitude and longitude can be given either in degrees, minutes and seconds (dms) or in degrees with decimals (dec). The user interface fills automatically corresponding dms or dec fields and its therefore not necessary to know the coordinates in both of the coordinate systems.
+* Latitude dms must be entered with positive numbers in format DD MM SS N or DD MM SS S where DD is 0 - 90, MM 0 - 59, SS 0 - 59 and N and S are compass directions for North or South.
+* Longitude dms must be entered with positive numbers in format DDD MM SS E or DDD MM SS W where DDD is 0 - 180, MM 0 - 59 and SS 0 - 59 and E and W are compass directions for East or West.
+* Latitude dec must be a positive or negative real number ranging from 0 to 90, northern latitudes are positive and southern latitudes are negative.
+* Longitude dec must be a positive or negative real number ranging from 0 to 180, eastern longitudes are positive and western longitudes are negative.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Mark coordinates as it is written in your reference. If no coordinates are mentioned, please use the coordinates of a known landmark (i.e. a city or village) nearby. To find the coordinates of this landmark, please use the 'Get Coordinates' functionality. The coordinates are important because the database has a map-based user interface, and localities without (or with grossly incorrect) coordinates are lost to the analyses.
 
 ## Locality Species
 The **Species** tab shows all species associated with the locality. Click on the column headers to sort. Click on the ">" button next to a taxon to view a full record (all taxonomic information, locality occurrences, etc.) of each species present.
 
 ## Locality Lithology
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The **Locality Lithology** tab contains information on [Lithology](#lithology), [Sedimentary Environment](#sedimentary-environment), [Sed Structures & Taphonomic Detail](#sed-structures-&-taphonomic-detail), [Depositional Context](#depositional-context).
+
+### Sedimentary Environment
+* General
+
+Emphasise this level.
+* Specific
+
+Include if well documented. Probably too fine a classification for most analyses.
 
 ## Locality Taphonomy
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The **Locality Taphonomy** tab contains information on [Fossil Assemblage](#fossil-assemblage), [Taphonomy](#taphonomy), [Collecting Methods](#collecting-methods).
 
 ## Locality Climate
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The **Locality Climate** tab contains information on [Environment](#environment), [Environment & Vegetation Detail](#environment-&-vegetation-detail), [Season](#season), [Vegetation](#vegetation), [Plant Sites](#plant-sites), [Pollen Record](#pollen-record).
+
+### Environment
+* Climate Type
+
+The general inferred climatic regime of the locality. Include especially when not based on the mammal fauna.
+### Vegetation
+* Biome
+
+Use in combination with Climate Type to create entities such as "temperate coniferous forest" or "tropical savanna" (in our usage, the latter has woodland to grassland).
+
+### Season
+* Seasonality
+
+Include if based on good evidence (non-mammalian). A very difficult but potentially very important field.
 
 ## Locality Ecometrics
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The **Locality Ecometrics** tab contains information on Ecometrics.
 
 ## Locality Archaeology
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The **Locality Archaeology** tab contains information on Archaeology.
 
 ## Locality Museums
 The **Museums** tab shows all museums with specimens associated with the locality. Click on the ">" button next to a record to view the full record
@@ -94,62 +135,3 @@ The **Projects** tab shows all projects associated with the locality. Click on t
 
 ## Locality Updates
 The **Updates** tab shows all updates to data for this record, sorted by date.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
