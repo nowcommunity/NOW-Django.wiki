@@ -1,4 +1,6 @@
-# Browsing the Database - Details
+# Browsing the Database
+
+# Details
 
 ## Navigation Bar
 
@@ -43,7 +45,7 @@ Details of the selected locality are displayed in the right window. The total nu
 
 The top of the record displays the Locality ID, the locality name and the country. Below are the latitude and longitude in degrees, minutes and seconds, and the locality's age.
 
-The Locality has eleven tabs:
+The Locality has the following tabs:
 [Age](#locality-age), 
 [Locality](#locality-locality), 
 [Species](#locality-species), 
@@ -116,6 +118,7 @@ The distance, in meters, from the Datum Plane (which see) to the bottom of the f
 
 * Subbasin
 
+[Top](#browsing-the-database)
 ## Locality Locality
 The **Locality** tab contains information on [Name](#name), [Latitude & Longitude](#latitude-&-longitude), [Locality](#locality), [Synonyms](#synonyms), and [Status](#status).
 ### Name
