@@ -278,14 +278,16 @@ The general climatic regime inferred for the locality.
 The general temperature regime characteristic of the overall environment. It basically refers to the climate and is included in case one wishes to specify a temperature regime independent of modern-day climate types. See also Climate Type.
 * Moisture
 
-The amount of moisture characteristic of the overall environment. It basically refers to the climate -- rainfall, evaporation, etc. This is distinct from Water Availability (which see), in that the latter refers to the availability of water to the vegetation of a plant locality. Because a plant locality may be sampling only a restricted subhabitat, the water availability may be different than in the overall environment (e.g., a plant locality could sample a wet area within a dry environment).
+The amount of moisture characteristic of the overall environment. It basically refers to the climate -- rainfall, evaporation, etc. This is distinct from Water Availability, in that the latter refers to the availability of water to the vegetation of a plant locality. Because a plant locality may be sampling only a restricted subhabitat, the water availability may be different than in the overall environment (e.g., a plant locality could sample a wet area within a dry environment).
 * Agent(s) of Disturbance
 
-The natural agents of major and recurring vegetational disturbance in the ecosystem. These are limited to water, fire, and wind. They can be specified in all combinations of the three terms, as below.
+The natural agents of major and recurring vegetational disturbance in the ecosystem. These are limited to water, fire, and wind. They can be specified in all combinations of the three terms.
+
 ### Environment & Vegetation Detail
 * Environment & Vegetation Detail
 
 A field to record miscellaneous observations and inferences about the vegetation or environment. Do so in a few words (such as "montane", "gallery forest" and "stream border").
+
 ### Season
 * Seasonality
 
@@ -293,10 +295,11 @@ Environments can exhibit seasonality of water availability, light, and temperatu
 * Seasonality Intensity
 
 The entries here modify the entries in the Seasonality field. They consist only of the characters plus (h) -- signifying high seasonality, underscore (m) -- signifying medium seasonality, and minus (l) -- signifying low seasonality. The order of the entries, and their number, is to match the respective entries in the Seasonality field. Thus, with "light" the entry in the seasonality field, "h" in the seasonality intensity table indicates high seasonality of light (such as would obtain in high latitudes). With "water-temp" the entry in the seasonality field, "ml" indicates medium water seasonality and low-temperature seasonality. With "water-light-temp" the entry in the seasonality field, "hhl" means high water and light seasonality, and low-temperature seasonality. And so on.
+
 ### Vegetation
 * Biome
 
-The biome inferred for the "eco-environment" of the locality. Biomes are major terrestrial ecosystem types, classified primarily on the basis of the major vegetation formation represented in the region, which is used as a shorthand not only for the dominant vegetation, but also for climatic and other physical factors. The choices given below represent the coarsest level of classification of present-day biomes, conforming to a number of textbook presentations. They are probably useful for the middle Tertiary and younger, though not all of them have necessarily been present for that span of time. Finer subdivisions, available in modern ecological schemes, are probably difficult to infer from available fossil evidence. Finer subdivisions may also represent more historically restricted, recently formed versions of the general categories. Obviously, there are many "paleobiomes" not in existence today; most of these have never been described explicitly as distinct "biomes" by either paleontologists or ecologists. However, often extinct ecosystems cannot fit comfortably into present-day classification schemes, and the definition of new biomes becomes necessary. For example, the Triassic Araucarioxylon forests represented in the Petrified Forest of Arizona cannot be described as "coniferous forest" in the modern sense. It is expected that the list below will be augmented, as appropriate, by the definition of paleobiomes based on future research. One of the purposes of this entry in the database is to encourage researchers working on Early Tertiary, Mesozoic, and Paleozoic faunas and floras to think in terms of paleobiomes.
+The biome inferred for the "eco-environment" of the locality. Biomes are major terrestrial ecosystem types, classified primarily on the basis of the major vegetation formation represented in the region, which is used as shorthand not only for the dominant vegetation but also for climatic and other physical factors. The choices given below represent the coarsest level of classification of present-day biomes, conforming to a number of textbook presentations. They are probably useful for the middle Tertiary and younger, though not all of them have necessarily been present for that span of time. Finer subdivisions, available in modern ecological schemes, are probably difficult to infer from available fossil evidence. Finer subdivisions may also represent more historically restricted, recently formed versions of the general categories. Obviously, there are many "palaeobiomes" not in existence today; most of these have never been described explicitly as distinct "biomes" by either palaeontologists or ecologists. However, often extinct ecosystems cannot fit comfortably into present-day classification schemes, and the definition of new biomes becomes necessary. For example, the Triassic Araucarioxylon forests represented in the Petrified Forest of Arizona cannot be described as "coniferous forest" in the modern sense. It is expected that the list below will be augmented, as appropriate, by the definition of palaeobiomes based on future research. One of the purposes of this entry in the database is to encourage researchers working on Early Tertiary, Mesozoic, and Paleozoic faunas and floras to think in terms of palaeobiomes.
 * Vegetation Height
 
 The average height of the vegetation, as opposed to that of any particular plant species. Values are in meters (m).
@@ -306,6 +309,7 @@ Overall structure of the vegetation.
 * Primary Productivity Level
 
 The general level of annual primary productivity inferred for the locality. Based upon any available evidence.
+
 ### Plant Sites
 * Nutrient Availability
 
@@ -313,17 +317,80 @@ Availability of nutrients to the plants of a locality.
 * Water Availability
 
 The amount of water available to the plants or vegetation sampled by a plant locality. This may be somewhat different from the value for the overall environment or region (see Moisture), because the plant locality may be sampling a particular subhabitat within the region.
+
 ### Pollen Record
+
+The percentage of various pollen types at the locality. The sum of these percentages may not exceed 100%.
 * Arboreal pollen (AP%)
+
+The percentage of arboreal pollen taxa (trees and shrubs).
+
 * Non-arboreal pollen (NAP%)
+
+The percentage of non-arboreal pollen taxa (herbs).
+
 * Other pollen (OP%)
+
+The percentage of other pollen, including Cyperaceae, aquatics, ferns, moss and algae.
+
 [Top](#browsing-the-database)
 ## Locality Ecometrics
 The **Locality Ecometrics** tab contains information on Ecometrics.
 
+### Ecometrics
+* Mean hypsodonty
+
+A computed value from those locality species that have a stored hypsodonty value. For calculations, the following values have been used hypsodont=3, mesodont=2, and brachyodont=1.
+
+* Estimate of annual precipitation (mm)
+* Estimate of mean annual temperature (°C)
+* Estimate of net primary productivity (g/m2/yr)
+* Woody cover percentage
+
 [Top](#browsing-the-database)
 ## Locality Archaeology
 The **Locality Archaeology** tab contains information on Archaeology.
+
+### Archaeology
+
+* Hominin skeletal remains
+
+Autogenerated field. True, if the Locality has any of the following taxa: Sahelanthropus, Orrorin, Ardipithecus, Kenyanthropus, Australopithecus, Paranthropus, or Homo.
+
+* Stone tool cut marks on bones
+* Bipedal footprints
+* Stone tool technology
+
+If the locality clearly mixes different temporal units, you can select up to three most important technological modes, cultural stages and regional 
+cultures that characterise the lithic assemblage. If the locality forms a single temporal unit (in archaeological terms), you should specify only one 
+technological mode, cultural stage, and regional culture.
+* Technological mode
+
+The Technological mode must be selected when the Stone tool technology is set.
+
+The designation of the Mode should be based on the most derived component of the lithic assemblage.
+
+Start filling the Technological mode from the leftmost column.
+
+Mode 1 - simple core and flake technology e.g. Oldowan
+
+Mode 2 - large bifaces, such as Acheulean hand axes and cleavers
+
+Mode 3 - prepared cores, especially Levallois technology and associated tool types such as L. points
+
+Mode 4 - blade technology and derived tool types such as bifacial projectiles
+
+Mode 5 - microblades or microliths
+
+If the locality clearly mixes different temporal units, you should select more than one mode. 
+
+* Cultural stage
+
+Select one from the list. Start filling the Cultural stage from the leftmost column.
+* Regional culture
+
+Start filling the Regional culture from the leftmost column or enter a new regional culture. Regional culture is usually geographically and temporally more restricted than the Cultural stage. Examples: Early Acheulean; Large Flake Acheulean; Mousterian; Tabun B; Stillbay; Aurignac. 
+
 
 [Top](#browsing-the-database)
 ## Locality Museums
