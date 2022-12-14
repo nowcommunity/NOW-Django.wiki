@@ -25,6 +25,7 @@
 
 ### Instructions
 - [[Browsing Lists|browsing-lists]]
+- [[Locality|locality]]
 - [[Browsing Details|browsing-details]]
 - [[Export and Maps|export-and-maps]]
 
