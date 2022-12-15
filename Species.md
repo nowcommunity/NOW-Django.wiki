@@ -1,7 +1,7 @@
 # Species
-Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
+Details of the selected species are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
-The top of the record displays the Locality ID, the locality name and the country. Below are the latitude and longitude in degrees, minutes and seconds, and the locality's age.
+The top of the record displays the species ID, genus name, species epithet and Unique Identifier. Below are the Order, Family and Subfamily or Tribe.
 
 The Species has the following tabs:
 [Taxonomy](#species-taxonomy), 
@@ -13,7 +13,7 @@ The Species has the following tabs:
 [Loc-Sp Info](#species-loc-sp-info), and 
 [Updates](#species-updates).
 
-![image](https://user-images.githubusercontent.com/19990676/203093651-0d3eeb2f-b3c1-4f7b-a804-2e4cfea79075.png)
+![image](https://user-images.githubusercontent.com/19990676/207868901-7cdfa87a-beb4-4ce9-bb66-9fcb7f6d19c4.png)
 
 ## Obligatory information
 
