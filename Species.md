@@ -149,32 +149,66 @@ The **Diet** tab contains information on [Diet](#species-diet).
 
 Most general food-type category.
 
-
 ### Diet 2
 
 General food-type category.
-
 
 ### Diet 3
 
 Detailed food-type category.
 
-
 ### Relative Fibre Content
 
 Relative content of plant fibre.
-
 
 ### Selectivity
 
 The degree to which the animal is selective in its diet, relative to others within the same general dietary type (as defined by the Diet 1-3 fields).
 
-
 ### Digestion
 
 For herbivores, type of digestion.
 
-
 ### Hunt/Forage
 
 Hunting mode for carnivores.
+
+[Top](#species)
+# Species Locomotion
+The **Locomotion** tab contains information on [Locomotion](#species-locomotion).
+
+[Top](#species)
+## Feeding Habitat
+### Feeding Habitat 1
+
+General habitat where the species feeds.
+
+### Feeding Habitat 2
+
+Detailed terrestrial feeding habitat.
+
+## Shelter Habitat
+### Shelter Habitat 1
+
+General habitat where the species shelters.
+
+### Shelter Habitat 2
+
+Detailed terrestrial shelter habitat.
+
+## Locomotion
+### Locomotion 1
+
+The most general substrate of locomotion.
+
+### Locomotion 2
+
+Specific substrate of terrestrial locomotion, or type of flying.
+
+### Locomotion 3
+
+The predominant mode of locomotor activity.
+
+### Activity
+
+Activity period inferred for the species.
