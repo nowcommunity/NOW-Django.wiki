@@ -49,50 +49,75 @@ The Linnean suborder or superfamily to which the species belongs.
 
 The Linnean family to which the species belongs.
 
-**Family name cannot be empty or contain a space.**
-
-**Use _incertae sedis_ when the family of the genus is not known.**
-
-**If the family is not known at data entry (a relatively common occurrence) the value Findout may be used.**
+* _**incertae sedis**_ when the family of the genus is not known
+* _**indet.**_ when nothing but the order for this taxon is known
+* when there are any uncertainties in the assignment of the family for this genus, enter '_**family attrib of genus uncertain**_' in the taxonomic status field
+* If the family is not known at data entry (a relatively common occurrence) the value '_**Findout**_' may be used. These species can be listed and updated later.
+* if there are any uncertainties in the family identification at a particular locality, enter '_**family id uncertain**_' in the ID status field, genus and species should be indet.
 
 ### Subfamily or Tribe
 
 The Linnean subfamily or tribe to which the species belongs.
 
+* use the most meaningful rank between family and genus for the family in question
+* leave blank when tribes/subfamilies are not commonly used for the family in question
+* Enter '_**Findout**_' if tribes/subfamilies are commonly used for the family but it is not known to you
+* Enter '_**Findout**_' if tribes/subfamilies are commonly used for this family but cannot be assigned for this taxon
+* leave blank when nothing but the order or family for this taxon is known
 
 ### Genus
 
-The generic name of the species.
+The generic name of the species. **Genus name cannot be empty or contain a space.**
 
-**Genus name cannot be empty or contain a space. Use _indet._ when the genus of the species cannot be assigned (when the genus is indet., species must also be indet.).**
-
-**Use _gen._ when the 'species' belongs to a distinct but unnamed genus (when the genus is gen., species should usually be sp.).**
+* _**indet.**_ when the genus of the species cannot be assigned (_**when the genus is indet., species must also be indet.**_)
+* _**gen.**_ when the "species" belongs to a distinct but unnamed genus (_**when the genus is gen., species should usually be sp.**_)
+* when there are any uncertainties in the assignment of the genus for this species, enter '_**genus attrib of species uncertain**_' in the taxonomic status field
+* if there are any uncertainties in the genus identification at a particular locality, enter '_**genus id uncertain**_' in the ID status field, species should be indet.
 
 ### Species
 
-The species epithet of the species.
+The species epithet of the species. **Species name cannot be empty.**
 
-**Species name cannot be empty.**
-
-**Use _indet._ when the species of the taxon cannot be assigned (NOTE: indeterminate taxa are often referred to as 'sp.' in the literature but you should use 'indet.' for them in NOW).**
-
-**Use _sp._ when the 'species' represents a distinct but unnamed species - when species is sp., the unique identifier must be completed.**
+* Use _**indet.**_ when the species of the taxon cannot be assigned (NOTE: indeterminate taxa are often referred to as 'sp.' in the literature but you should use 'indet.' for them in NOW)
+* Use _**sp.**_ when the 'species' represents a distinct but unnamed species - when species is sp., the unique identifier must be completed
+* if there are any uncertainties in the species identification at a particular locality, enter '_**species id uncertain**_' in the ID status field
 
 ### Unique Identifier
 
 Makes the species entry unique.
 
+* usually left blank (automatically filled with '-')
+* _**mandatory when sp. in the species field**_: to indicate new, unnamed species, use 'nov. Locality', or 'nov. Author', or simply 'Locality' (Note: NEVER enter the names of new, unpublished taxa, as this will invalidate the name)
+* subspecies name if absolutely necessary (avoid using subspecies where possible or enter into the 'Additional Info' field when adding the species into a location). Subspecies can often be considered as actual species by different authors – for example, _Canis palmidens_ appears in literature also as _Canis chicliensis palmidens_ – so it is good to also check whether the genus in question already has the same subspecies name as a species level entry in the database.
+* may also be used to create informal subdivisions ('small', 'large') of taxa
+* Avoid using meaningless distinctions such as 1, 2 or A, B in the unique field, unless following a Locality name even if thus given in the literature
 
 ### Taxon Status
 
-The current status (public or private) of a species record.
+A taxonomic qualifier common to all occurrences of this taxon. Usually, the taxonomic status is blank.
 
+Valid entries are:
+* family attrib of genus uncertain
+* genus attrib of species uncertain
+* informal species
+* species validity uncertain
+* taxonomic validity uncertain
+* NOW synonym
+
+'_**Species validity uncertain**_' is used for taxa that belong to a specific genus but have an uncertain standing as separate species (often due to lack of knowledge).
+
+'_**Taxonomic validity uncertain**_' indicates taxa that are most likely invalid, nomina dubia, listed only in very old literature, or chimaeras but still persist in literature sources as listed species.
 
 ## Comment
 ### Comment
 
-Comments on the species taxonomy
+Comments on the species taxonomy.
 
+For most taxa, Taxonomic Comment should be left blank.
+
+* This field is meant for additional, relevant taxonomic information that does not fit into the common database fields
+* Could be, for example, 'Several subspecies recognized' or 'Possibly synonymous with Machairodus aphanistus' ' validity uncertain' should be chosen for 'Taxonomic status')
+* Taxonomic comments can only be added by taxonomic coordinators or NOW administrators, but you are very welcome to suggest relevant comments
 
 ## Author
 ### Author
