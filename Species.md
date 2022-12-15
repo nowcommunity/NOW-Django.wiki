@@ -123,3 +123,17 @@ For most taxa, Taxonomic Comment should be left blank.
 ### Author
 
 The taxon authorship.
+
+[Top](#species)
+# Species Synonyms
+The **Synonyms** tab contains information on [Synonyms](#species-synonyms).
+
+[Top](#species)
+## Species Synonyms
+### Synonyms
+
+If there are commonly known synonymous names, for example, the species used to be classified under a different genus, the synonymous name(s) should be entered here (see also examples for entering a taxon under a synonymous name into a locality - last example)
+
+Some taxonomic names also have several different spellings which all appear in the common literature. For example, _Lynx pardinus_ and _Lynx pardina_ are both commonly used for the same species, but only one of the names is correct (_Lynx pardinus_ is the original name) and the other should be entered as its synonym.
+
+In any other (possible) synonymy cases, please contact Indrė Žliobaitė or Kari Lintulaakso before entering a new synonym into the database.
