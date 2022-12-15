@@ -137,3 +137,44 @@ If there are commonly known synonymous names, for example, the species used to b
 Some taxonomic names also have several different spellings which all appear in the common literature. For example, _Lynx pardinus_ and _Lynx pardina_ are both commonly used for the same species, but only one of the names is correct (_Lynx pardinus_ is the original name) and the other should be entered as its synonym.
 
 In any other (possible) synonymy cases, please contact Indrė Žliobaitė or Kari Lintulaakso before entering a new synonym into the database.
+
+[Top](#species)
+# Species Diet
+The **Diet** tab contains information on [Diet](#species-diet).
+
+[Top](#species)
+## Species Diet
+## Diet Information
+### Diet 1
+
+Most general food-type category.
+
+
+### Diet 2
+
+General food-type category.
+
+
+### Diet 3
+
+Detailed food-type category.
+
+
+### Relative Fibre Content
+
+Relative content of plant fibre.
+
+
+### Selectivity
+
+The degree to which the animal is selective in its diet, relative to others within the same general dietary type (as defined by the Diet 1-3 fields).
+
+
+### Digestion
+
+For herbivores, type of digestion.
+
+
+### Hunt/Forage
+
+Hunting mode for carnivores.
