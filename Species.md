@@ -212,3 +212,35 @@ The predominant mode of locomotor activity.
 ### Activity
 
 Activity period inferred for the species.
+
+[Top](#species)
+# Species Size
+The **Size** tab contains information on [Size](#size), [Sexual Dimorphism](#sexual-dimorphism), and [Population](#population).
+
+[Top](#species)
+## Size
+### Body Mass (g)
+
+Average adult body mass for the species.
+
+### Brain Mass (g)
+
+Average adult brain mass for the species.
+
+### Snout-Vent Length
+
+A crude description of the overall body length of adults of the species.
+
+## Sexual Dimorphism
+### Sexual Dimorphism - Size
+
+The existence of sexual dimorphism in overall size.
+
+### Sexual Dimorphism - Display
+
+The existence of sexual dimorphism in display structures.
+
+## Population
+### Population Structure
+
+Indicates whether a species is solitary or social.
