@@ -1,3 +1,71 @@
+# Reference
+Details of the selected Reference are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
+
+The top of the record displays the Reference ID. Below is the citation.
+
+The Reference has the following tabs:
+[Reference Details](#species-reference details), 
+[Locality](#species-locality), and 
+[Species](#species-species).
+
+![image](https://user-images.githubusercontent.com/19990676/208680605-bda668dd-b4bc-482a-bf7b-2fca02ad6713.png)
+
+
+## Obligatory information
+
+Book must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+Book Chapter must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+Conference Proceeding must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+Editing must have Authors and surname and initials fields must be set.
+
+Electronic Citation must have Authors or Editors and surname and initials fields must be set.
+
+Internet Communication must have Sender or Recipient and surname and initials fields must be set.
+
+Journal must have Authors or Editors of Issue and surname and initials fields must be set.
+
+Manuscript must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+Notes must have Authors and surname and initials fields must be set.
+
+Personal Communication must have Authors or Recipients and surname and initials fields must be set.
+
+Report must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+Thesis/Dissertation must have Authors and surname and initials fields must be set.
+
+Undefined must have authors_primary, authors_secondary or authors_series and surname and initials fields must be set.
+
+Unpublished Work must have Authors, Editors or Series Editors and surname and initials fields must be set.
+
+[Top](#Reference)
+# Reference Reference Details
+The **Reference Details** tab contains information on [Reference Details](#reference-details).
+
+[Top](#Reference)
+## Reference Details
+### Reference Type
+
+**Allowed values**
+* 2 /Book
+* 3/Book Chapter
+* 5/Conference Proceeding
+* 13/Editing
+* 6/Electronic Citation
+* 7/Internet Communication
+* 1/Journal
+* 11/Manuscript
+* 12/Notes
+* 10/Personal Communication
+* 8/Report
+* 4/Thesis/Dissertation
+* 14/Undefined
+* 9/Unpublished Work
+
+Table 1. Fields used for various Reference Types.
 |                   | Book | Book Chapter | Conference Proceeding | Editing | Electronic Citation | Internet Communication | Journal | Manuscript | Notes | Personal Communication | Report | Thesis/Dissertation | Undefined | Unpublished Work  |
 |-------------------|------|--------------|-----------------------|---------|---------------------|------------------------|---------|------------|-------|------------------------|--------|---------------------|-----------|-------------------|
 | Abstract          | 1    | 1            | 1                     |         | 1                   |                        | 1       |            |       |                        | 1      | 1                   | 1         | 1                 |
