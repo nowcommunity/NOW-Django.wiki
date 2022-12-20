@@ -523,3 +523,7 @@ Reported δ18O minimum value for Locality Species.
 ### dO18 STDEV
 
 Reported δ18O standard deviation for Locality Species.
+
+[Top](#species)
+# Species Updates
+The **Updates** tab shows all updates to data for this record, sorted by date.
