@@ -4,42 +4,42 @@ Details of the selected Reference are displayed in the right window. The total n
 The top of the record displays the Reference ID. Below is the citation.
 
 The Reference has the following tabs:
-[Reference Details](#species-reference details), 
-[Locality](#species-locality), and 
-[Species](#species-species).
+[Reference Details](#reference-reference-details), 
+[Locality](#reference-locality), and 
+[Species](#reference-species).
 
-![image](https://user-images.githubusercontent.com/19990676/208680605-bda668dd-b4bc-482a-bf7b-2fca02ad6713.png)
+![image](https://user-images.githubusercontent.com/19990676/208699632-380d0216-f1ed-44b2-affd-cf79f9a1c1d5.png)
 
 
 ## Obligatory information
 
-Book must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Book** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
-Book Chapter must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Book Chapter** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
-Conference Proceeding must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Conference Proceeding** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
-Editing must have Authors and surname and initials fields must be set.
+**Editing** must have Authors and surname and initials fields must be set.
 
-Electronic Citation must have Authors or Editors and surname and initials fields must be set.
+**Electronic Citation** must have Authors or Editors and surname and initials fields must be set.
 
-Internet Communication must have Sender or Recipient and surname and initials fields must be set.
+**Internet Communication** must have Sender or Recipient and surname and initials fields must be set.
 
-Journal must have Authors or Editors of Issue and surname and initials fields must be set.
+**Journal** must have Authors or Editors of Issue and surname and initials fields must be set.
 
-Manuscript must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Manuscript** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
-Notes must have Authors and surname and initials fields must be set.
+**Notes** must have Authors and surname and initials fields must be set.
 
-Personal Communication must have Authors or Recipients and surname and initials fields must be set.
+**Personal Communication** must have Authors or Recipients and surname and initials fields must be set.
 
-Report must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Report** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
-Thesis/Dissertation must have Authors and surname and initials fields must be set.
+**Thesis/Dissertation** must have Authors and surname and initials fields must be set.
 
-Undefined must have authors_primary, authors_secondary or authors_series and surname and initials fields must be set.
+**Undefined** must have authors_primary, authors_secondary or authors_series and surname and initials fields must be set.
 
-Unpublished Work must have Authors, Editors or Series Editors and surname and initials fields must be set.
+**Unpublished Work** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
 [Top](#Reference)
 # Reference Reference Details
@@ -50,7 +50,7 @@ The **Reference Details** tab contains information on [Reference Details](#refer
 ### Reference Type
 
 **Allowed values**
-* 2 /Book
+* 2/Book
 * 3/Book Chapter
 * 5/Conference Proceeding
 * 13/Editing
@@ -65,70 +65,72 @@ The **Reference Details** tab contains information on [Reference Details](#refer
 * 14/Undefined
 * 9/Unpublished Work
 
+Depending on which Reference Type is selected, the user interface displays different fields (Table 1.)
+
 Table 1. Fields used for various Reference Types.
 |                   | Book | Book Chapter | Conference Proceeding | Editing | Electronic Citation | Internet Communication | Journal | Manuscript | Notes | Personal Communication | Report | Thesis/Dissertation | Undefined | Unpublished Work  |
 |-------------------|------|--------------|-----------------------|---------|---------------------|------------------------|---------|------------|-------|------------------------|--------|---------------------|-----------|-------------------|
-| Abstract          | 1    | 1            | 1                     |         | 1                   |                        | 1       |            |       |                        | 1      | 1                   | 1         | 1                 |
-| Access Date       |      |              |                       |         | 1                   |                        |         |            |       |                        |        |                     |           |                   |
-| Authors           | 1    | 1            | 1                     | 1       | 1                   |                        | 1       | 1          | 1     | 1                      | 1      | 1                   |           | 1                 |
-| authors_primary   |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| authors_secondary |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| authors_series    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| Book Title        |      | 1            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| Chapter No        |      | 1            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| Chapter Title     |      | 1            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| City              | 1    | 1            | 1                     |         |                     |                        | 1       |            |       |                        |        |                     |           |                   |
-| Date              |      |              |                       | 1       |                     |                        |         | 2          | 1     |                        |        |                     |           |                   |
-| Date of Message   |      |              |                       |         |                     | 1                      |         |            |       |                        |        |                     |           |                   |
-| Date Sent         |      |              |                       |         |                     |                        |         |            |       | 1                      |        |                     |           |                   |
-| date_primary      |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| date_secondary    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| Degree            |      |              |                       |         |                     |                        |         |            |       |                        |        | 1                   |           |                   |
-| Edition           | 1    | 1            | 1                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| Editors           | 1    | 1            | 1                     |         | 1                   |                        |         | 1          |       |                        | 1      |                     |           | 1                 |
-| Editors of Issue  |      |              |                       |         |                     |                        | 1       |            |       |                        |        |                     |           |                   |
-| End Page                |      | 1            | 1                     |         |                     |                        | 1       |            |       |                        | 1      |                     | 1         |                   |
-| exact_date              |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| gen_notes               |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| Initials                | 3    | 3            | 3                     | 1       | 2                   | 2                      | 2       | 3          | 1     | 2                      | 3      | 1                   | 3         | 3                 |
-| Institution             |      |              |                       |         |                     |                        |         |            |       |                        |        | 1                   |           |                   |
-| ISBN                    | 1    | 1            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| ISSN/ISBN               |      |              |                       |         |                     |                        | 1       |            |       |                        |        |                     |           |                   |
-| issn_isbn               |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| Issue                   |      |              |                       |         |                     |                        | 1       |            |       |                        |        |                     | 1         |                   |
-| Journal                 |      |              | 1                     |         |                     |                        | 1       |            |       |                        |        |                     | 1         |                   |
-| Language                | 1    | 1            | 1                     |         | 1                   | 1                      | 1       | 1          |       | 1                      | 1      | 1                   | 1         | 1                 |
-| Last Update (Day Month) |      |              |                       |         | 1                   |                        |         |            |       |                        |        |                     |           |                   |
-| Last Update (Year)      |      |              |                       |         | 1                   |                        |         |            |       |                        |        |                     |           |                   |
-| misc_1                  |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| misc_2                  |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| No of Pages             | 1    |              |                       |         |                     |                        |         |            |       |                        |        | 1                   |           |                   |
-| Notes                   | 1    | 1            | 1                     | 1       | 1                   | 1                      | 1       | 1          | 1     | 1                      | 1      | 1                   |           | 1                 |
-| Organisation            |      |              |                       |         | 1                   |                        |         | 1          |       |                        |        |                     |           | 1                 |
-| Pub Place               |      |              |                       |         |                     |                        |         |            |       |                        | 1      |                     | 1         |                   |
-| Publication Year    |      |              | 1                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| Publisher           | 1    | 1            | 1                     |         |                     |                        | 1       |            |       |                        | 1      |                     | 1         |                   |
-| Recipient           |      |              |                       |         |                     | 1                      |         |            |       |                        |        |                     |           |                   |
-| Recipients          |      |              |                       |         |                     |                        |         |            |       | 1                      |        |                     |           |                   |
-| Recipient's e-mail  |      |              |                       |         |                     | 1                      |         |            |       |                        |        |                     |           |                   |
-| Reference Type      | 1    | 1            | 1                     | 1       | 1                   | 1                      | 1       | 1          | 1     | 1                      | 1      | 1                   | 1         | 1                 |
-| Report Name         |      |              |                       |         |                     |                        |         |            |       |                        | 1      |                     |           |                   |
-| Report Number       |      |              |                       |         |                     |                        |         |            |       |                        | 1      |                     |           |                   |
-| Sender              |      |              |                       |         |                     | 1                      |         |            |       |                        |        |                     |           |                   |
-| Sender's e-mail     |      |              |                       |         |                     | 1                      |         |            |       |                        |        |                     |           |                   |
-| Series Editors      | 1    | 1            | 1                     |         |                     |                        |         | 1          |       |                        | 1      |                     |           | 1                 |
-| Series Title        | 1    | 1            | 1                     |         |                     |                        | 1       | 1          |       |                        | 1      |                     |           | 1                 |
-| Start Page          |      | 1            | 1                     |         |                     |                        | 1       |            |       |                        | 1      |                     | 1         |                   |
-| Subject             |      |              |                       |         |                     | 1                      |         |            | 1     |                        |        |                     |           |                   |
-| Surname             | 3    | 3            | 3                     | 1       | 2                   | 2                      | 2       | 3          | 1     | 2                      | 3      | 1                   | 3         | 3                 |
-| Title               | 1    |              | 1                     | 1       | 1                   |                        | 1       | 1          |       |                        | 1      | 1                   |           | 1                 |
-| Title of Conference |      |              | 1                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
-| Title of Issue      |      |              |                       |         |                     |                        | 1       |            |       |                        |        |                     |           |                   |
-| title_primary      |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| title_secondary    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| title_series       |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | 1         |                   |
-| Type               |      |              |                       |         |                     |                        |         |            |       | 1                      |        |                     |           |                   |
-| Volume             | 1    | 1            | 1                     |         |                     |                        | 1       |            |       |                        |        |                     | 1         |                   |
-| Web/URL            | 1    | 1            | 1                     |         | 1                   |                        | 1       |            |       |                        | 1      | 1                   | 1         | 1                 |
-| Year               | 1    | 1            |                       | 1       |                     | 1                      | 1       |            | 1     | 1                      | 1      | 1                   |           | 1                 |
-| Year of Conference |      |              | 1                     |         |                     |                        |         |            |       |                        |        
+| Abstract          | x    | x            | x                     |         | x                   |                        | x       |            |       |                        | x      | x                   | x         | x                 |
+| Access Date       |      |              |                       |         | x                   |                        |         |            |       |                        |        |                     |           |                   |
+| Authors           | x    | x            | x                     | x       | x                   |                        | x       | x          | x     | x                      | x      | x                   |           | x                 |
+| authors_primary   |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| authors_secondary |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| authors_series    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| Book Title        |      | x            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| Chapter No        |      | x            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| Chapter Title     |      | x            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| City              | x    | x            | x                     |         |                     |                        | x       |            |       |                        |        |                     |           |                   |
+| Date              |      |              |                       | x       |                     |                        |         | x          | x     |                        |        |                     |           |                   |
+| Date of Message   |      |              |                       |         |                     | x                      |         |            |       |                        |        |                     |           |                   |
+| Date Sent         |      |              |                       |         |                     |                        |         |            |       | x                      |        |                     |           |                   |
+| date_primary      |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| date_secondary    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| Degree            |      |              |                       |         |                     |                        |         |            |       |                        |        | x                   |           |                   |
+| Edition           | x    | x            | x                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| Editors           | x    | x            | x                     |         | x                   |                        |         | x          |       |                        | x      |                     |           | x                 |
+| Editors of Issue  |      |              |                       |         |                     |                        | x       |            |       |                        |        |                     |           |                   |
+| End Page                |      | x            | x                     |         |                     |                        | x       |            |       |                        | x      |                     | x         |                   |
+| exact_date              |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| gen_notes               |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| Initials                | x    | x            | x                     | x       | x                   | x                      | x       | x          | x     | x                      | x      | x                   | x         | x                 |
+| Institution             |      |              |                       |         |                     |                        |         |            |       |                        |        | x                   |           |                   |
+| ISBN                    | x    | x            |                       |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| ISSN/ISBN               |      |              |                       |         |                     |                        | x       |            |       |                        |        |                     |           |                   |
+| issn_isbn               |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| Issue                   |      |              |                       |         |                     |                        | x       |            |       |                        |        |                     | x         |                   |
+| Journal                 |      |              | x                     |         |                     |                        | x       |            |       |                        |        |                     | x         |                   |
+| Language                | x    | x            | x                     |         | x                   | x                      | x       | x          |       | x                      | x      | x                   | x         | x                 |
+| Last Update (Day Month) |      |              |                       |         | x                   |                        |         |            |       |                        |        |                     |           |                   |
+| Last Update (Year)      |      |              |                       |         | x                   |                        |         |            |       |                        |        |                     |           |                   |
+| misc_1                  |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| misc_2                  |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| No of Pages             | x    |              |                       |         |                     |                        |         |            |       |                        |        | x                   |           |                   |
+| Notes                   | x    | x            | x                     | x       | x                   | x                      | x       | x          | x     | x                      | x      | x                   |           | x                 |
+| Organisation            |      |              |                       |         | x                   |                        |         | x          |       |                        |        |                     |           | x                 |
+| Pub Place               |      |              |                       |         |                     |                        |         |            |       |                        | x      |                     | x         |                   |
+| Publication Year    |      |              | x                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| Publisher           | x    | x            | x                     |         |                     |                        | x       |            |       |                        | x      |                     | x         |                   |
+| Recipient           |      |              |                       |         |                     | x                      |         |            |       |                        |        |                     |           |                   |
+| Recipients          |      |              |                       |         |                     |                        |         |            |       | x                      |        |                     |           |                   |
+| Recipient's e-mail  |      |              |                       |         |                     | x                      |         |            |       |                        |        |                     |           |                   |
+| Reference Type      | x    | x            | x                     | x       | x                   | x                      | x       | x          | x     | x                      | x      | x                   | x         | x                 |
+| Report Name         |      |              |                       |         |                     |                        |         |            |       |                        | x      |                     |           |                   |
+| Report Number       |      |              |                       |         |                     |                        |         |            |       |                        | x      |                     |           |                   |
+| Sender              |      |              |                       |         |                     | x                      |         |            |       |                        |        |                     |           |                   |
+| Sender's e-mail     |      |              |                       |         |                     | x                      |         |            |       |                        |        |                     |           |                   |
+| Series Editors      | x    | x            | x                     |         |                     |                        |         | x          |       |                        | x      |                     |           | x                 |
+| Series Title        | x    | x            | x                     |         |                     |                        | x       | x          |       |                        | x      |                     |           | x                 |
+| Start Page          |      | x            | x                     |         |                     |                        | x       |            |       |                        | x      |                     | x         |                   |
+| Subject             |      |              |                       |         |                     | x                      |         |            | x     |                        |        |                     |           |                   |
+| Surname             | x    | x            | x                     | x       | x                   | x                      | x       | x          | x     | x                      | x      | x                   | x         | x                 |
+| Title               | x    |              | x                     | x       | x                   |                        | x       | x          |       |                        | x      | x                   |           | x                 |
+| Title of Conference |      |              | x                     |         |                     |                        |         |            |       |                        |        |                     |           |                   |
+| Title of Issue      |      |              |                       |         |                     |                        | x       |            |       |                        |        |                     |           |                   |
+| title_primary      |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| title_secondary    |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| title_series       |      |              |                       |         |                     |                        |         |            |       |                        |        |                     | x         |                   |
+| Type               |      |              |                       |         |                     |                        |         |            |       | x                      |        |                     |           |                   |
+| Volume             | x    | x            | x                     |         |                     |                        | x       |            |       |                        |        |                     | x         |                   |
+| Web/URL            | x    | x            | x                     |         | x                   |                        | x       |            |       |                        | x      | x                   | x         | x                 |
+| Year               | x    | x            |                       | x       |                     | x                      | x       |            | x     | x                      | x      | x                   |           | x                 |
+| Year of Conference |      |              | x                     |         |                     |                        |         |            |       |                        |        
