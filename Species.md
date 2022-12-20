@@ -325,7 +325,7 @@ As per Žliobaitė, et al., (2016).
 
 ### Mesowear
 
-Be sure that you are reporting mesowear value for an individual species, not for a locality species.
+Be sure that you are reporting mesowear value for an individual species, not for a Locality Species.
 
 ### Type
 
@@ -425,6 +425,8 @@ Species abundance at the Locality.
 ### Body Mass (g)
 
 ### Mesowear
+
+Be sure that you are reporting mesowear value for a Locality Species, not for an individual species.
 
 **Allowed values:**
 * abr/Abrasion-dominated
