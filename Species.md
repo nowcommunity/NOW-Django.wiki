@@ -13,7 +13,8 @@ The Species has the following tabs:
 [Loc-Sp Info](#species-loc-sp-info), and 
 [Updates](#species-updates).
 
-![image](https://user-images.githubusercontent.com/19990676/207868901-7cdfa87a-beb4-4ce9-bb66-9fcb7f6d19c4.png)
+![image](https://user-images.githubusercontent.com/19990676/208680605-bda668dd-b4bc-482a-bf7b-2fca02ad6713.png)
+
 
 ## Obligatory information
 
