@@ -8,7 +8,7 @@ The Reference has the following tabs:
 [Locality](#reference-locality), and 
 [Species](#reference-species).
 
-![image](https://user-images.githubusercontent.com/19990676/208699632-380d0216-f1ed-44b2-affd-cf79f9a1c1d5.png)
+![image](https://user-images.githubusercontent.com/19990676/208705822-9bf675f2-7d25-4276-b160-786075529893.png)
 
 
 ## Obligatory information
@@ -134,3 +134,22 @@ Table 1. Fields used for various Reference Types.
 | Web/URL            | x    | x            | x                     |         | x                   |                        | x       |            |       |                        | x      | x                   | x         | x                 |
 | Year               | x    | x            |                       | x       |                     | x                      | x       |            | x     | x                      | x      | x                   |           | x                 |
 | Year of Conference |      |              | x                     |         |                     |                        |         |            |       |                        |        
+
+## Action buttons
+### Add Authors
+
+![image](https://user-images.githubusercontent.com/19990676/208702879-0ff8b2be-6992-4723-8a93-b03ce33f262f.png)
+
+You can add new Authors by entering their Surname and Initials. By pressing the **Remove** button, you can remove the Author.
+
+## Add Editors
+
+![image](https://user-images.githubusercontent.com/19990676/208704614-82a514da-4f97-4994-a885-52644ecbb9bc.png)
+
+You can add new Editors by entering their Surname and Initials. By pressing the **Remove** button, you can remove the Editor.
+
+## Add Series Editors
+
+![image](https://user-images.githubusercontent.com/19990676/208704876-9757091e-1fb7-4d09-b7b8-6884e0b292d7.png)
+
+You can add new Series Editors by entering their Surname and Initials. By pressing the **Remove** button, you can remove the Series Editor.
