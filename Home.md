@@ -27,6 +27,7 @@
 - [[Browsing Lists|browsing-lists]]
 - [[Locality|locality]]
 - [[Species|species]]
+- [[Reference|Reference]]
 - [[Browsing Details|browsing-details]]
 - [[Export and Maps|export-and-maps]]
 
