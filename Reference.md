@@ -4,9 +4,9 @@ Details of the selected Reference are displayed in the right window. The total n
 The top of the record displays the Reference ID. Below is the citation.
 
 The Reference has the following tabs:
-[Reference Details](#reference-reference-details), 
-[Locality](#reference-locality), and 
-[Species](#reference-species).
+[Reference](#reference-reference-tab), 
+[Locality](#reference-locality-tab), and 
+[Species](#reference-species-tab).
 
 ![image](https://user-images.githubusercontent.com/19990676/208705822-9bf675f2-7d25-4276-b160-786075529893.png)
 
@@ -42,8 +42,8 @@ The Reference has the following tabs:
 **Unpublished Work** must have Authors, Editors or Series Editors and surname and initials fields must be set.
 
 [Top](#Reference)
-# Reference Reference Details
-The **Reference Details** tab contains information on [Reference Details](#reference-details).
+# Reference: Reference Tab
+The **Reference** tab contains information on [Reference Details](#reference-details).
 
 [Top](#Reference)
 ## Reference Details
@@ -135,6 +135,7 @@ Table 1. Fields used for various Reference Types.
 | Year               | x    | x            |                       | x       |                     | x                      | x       |            | x     | x                      | x      | x                   |           | x                 |
 | Year of Conference |      |              | x                     |         |                     |                        |         |            |       |                        |        
 
+[Top](#Reference)
 ## Action buttons
 ### Add Authors
 
@@ -156,4 +157,11 @@ You can add new Series Editors by entering their Surname and Initials. By pressi
 
 ## Adding or Removing Author, Editor or Series Editor data
 ![image](https://user-images.githubusercontent.com/19990676/208880366-8d9ea22a-5a06-44a4-906a-711052e8d7e1.png)
- 
+
+[Top](#Reference)
+# Reference: Locality Tab
+The **Locality** tab lists Localities that have information entered from the Reference.
+
+[Top](#Reference)
+# Reference: Species Tab
+The **Species** tab lists Species that have information entered from the Reference.
