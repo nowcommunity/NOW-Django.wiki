@@ -153,3 +153,7 @@ You can add new Editors by entering their Surname and Initials. By pressing the 
 ![image](https://user-images.githubusercontent.com/19990676/208704876-9757091e-1fb7-4d09-b7b8-6884e0b292d7.png)
 
 You can add new Series Editors by entering their Surname and Initials. By pressing the **Remove** button, you can remove the Series Editor.
+
+## Adding or Removing Author, Editor or Series Editor data
+![image](https://user-images.githubusercontent.com/19990676/208880366-8d9ea22a-5a06-44a4-906a-711052e8d7e1.png)
+ 
