@@ -160,8 +160,9 @@ You can add new Series Editors by entering their Surname and Initials. By pressi
 
 [Top](#Reference)
 # Reference: Locality Tab
-The **Locality** tab lists Localities that have information entered from the Reference.
+The **Locality** tab shows all Localities associated with the Reference. Click on the ">" button next to a record to view the full record
 
 [Top](#Reference)
 # Reference: Species Tab
-The **Species** tab lists Species that have information entered from the Reference.
+The **Species** tab shows all Species associated with the Reference. Click on the ">" button next to a record to view the full record
+
