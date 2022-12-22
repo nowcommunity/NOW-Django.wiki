@@ -1,5 +1,15 @@
 ##  [Back to Instructions Main page](https://github.com/nowcommunity/NOW/wiki#instructions)
 
+# Locality List
+![image](https://user-images.githubusercontent.com/19990676/209151166-b417b368-4705-488a-ade3-188ca4e39850.png)
+
+## Filtering
+You can filter the list by entering search terms:
+* use % for wildcard in text fields
+* for numerical search terms use entries like: 10, <10, >10, <=10, >=10, 10...20, 0.3...0.4
+* for country or continent, use the name or a comma-separated list of country or continent or both names. Use % for wildcard.
+* > Examples: china,europe / af / %ara.
+
 # Locality
 Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
