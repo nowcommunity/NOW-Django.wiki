@@ -1,4 +1,4 @@
-##  [Back to Instructions Main page](../#instructions)
+##  [Back to Instructions Main page](https://github.com/nowcommunity/NOW/wiki#instructions)
 
 # Reference
 Details of the selected Reference are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
