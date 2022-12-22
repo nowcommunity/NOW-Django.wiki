@@ -10,6 +10,8 @@ You can filter the list by entering search terms:
 * for country or continent, use the name or a comma-separated list of country or continent or both names. Use % for wildcard.
 * > Examples: china,europe / af / %ara.
 
+You can select a specific Locality to view by clicking the Go to record ![image](https://user-images.githubusercontent.com/19990676/209160221-be2dabb4-0739-4741-838e-6bc5fd48a098.png) button next to the Locality name. This will take you to the Locality details page.
+
 # Locality
 Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
