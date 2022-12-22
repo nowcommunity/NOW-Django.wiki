@@ -1,5 +1,12 @@
 ##  [Back to Instructions Main page](https://github.com/nowcommunity/NOW/wiki#instructions)
 
+# Species List
+![image](https://user-images.githubusercontent.com/19990676/209154621-53a6c451-037e-4abf-b8ed-8830cbb10c42.png)
+
+## Filtering
+You can filter the list by entering search terms:
+* use % for wildcard in text fields
+
 # Species
 Details of the selected species are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
