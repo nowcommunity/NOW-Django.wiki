@@ -1,98 +1,75 @@
 # Time Unit
-Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
+Details of the selected Time Unit are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
-The top of the record displays the Locality ID, the locality name and the country. Below are the latitude and longitude in degrees, minutes and seconds, and the locality's age.
+The top of the record displays the Time Unit ID and the Time Unit name. Below are the minimum and maximum ages in Ma, the sequence and rank.
 
-The Locality has the following tabs:
-[Age](#locality-age), 
-[Locality](#locality-locality), 
-[Species](#locality-species), 
-[Lithology](#locality-lithology), 
-[Taphonomy](#locality-taphonomy), 
-[Climate](#locality-climate), 
-[Ecometrics](#locality-ecometrics), 
-[Archaeology](#locality-archaeology), 
-[Museums](#locality-museums), 
-[Projects](#locality-projects), and 
-[Updates](#locality-updates).
+The Time Unit has the following tabs:[Time Unit](#time-unit-time-unit-tab), [Localities](#time-unit-localities-tab), and [Updates](#time-unit-updates-tab).
 
 ![image](https://user-images.githubusercontent.com/19990676/208943670-b535417e-977f-4ee4-85b0-9ffd8d97b07c.png)
 
 ## Obligatory information
 
-Locality [name](#name), [country](#country), [coordinates](#coordinates), and [age](#age) are minimum requirements when entering a new locality into NOW.
+Time Unit [name](#name), [rank](#rank), [sequence](#sequence), [Lower Time Unit Bound](#lower-time-unit-bound), and [Upper Time Unit Bound](#upper-time-unit-bound) are minimum requirements when entering a new Time Unit into NOW.
 
-[Top](#locality)
-# Locality Age
-The **Age** tab contains information on [Age](#age), [Lithostratigraphy](#lithostratigraphy), [Sample Unit](#sample-unit), and [Basin information](#basin-information).
-
-[Top](#locality)
-## Lithostratigraphy
-### Group
-
-The name of the stratigraphic group in which the locality is found. Group, as used here, is the highest of the hierarchical stratigraphic terms: group, formation, member, bed. It should be used flexibly to include appropriate designations for the locality. For example Newark Supergroup belongs here, though technically of a higher hierarchical level, because it is more informative than the less well-known corresponding group names.
+[Top](#time-unit)
+# Time Unit: Time Unit tab
+The **Time Unit** tab contains information on [Time Unit](#time-unit-1), [Lower Time Unit Bound](#lower-time-unit-bound), and [Upper Time Unit Bound](#upper-time-unit-bound).
 
 ## Time Unit
 ### Name
 
-
-
+Name of the geological time unit.
 
 ### Rank
 
-
-
+The rank, if applicable, in the chronostratigraphic sequence.
 
 ### Sequence
 
-
-
+The chronostratigraphic sequence to which the time unit belongs (e.g., "GSSP" [global stratotype section and point], "Magnetic Polarity Timescale", "North American Land Mammal Age", etc.).
 
 ### Comment
 
-
-
+Comment on the time unit.
 
 ## Lower Time Unit Bound
 ### ID
 
-
-
+A unique ID assigned to the boundary.
 
 ### Name
 
-
-
+An arbitrary name assigned to the boundary.
 
 ### Age (Ma)
 
-
-
+Age assigned to the time unit boundary.
 
 ### Comment
 
-
-
+Comment on boundary & age assignment.
 
 ## Upper Time Unit Bound
 ### ID
 
-
-
+A unique ID assigned to the boundary.
 
 ### Name
 
-
-
+An arbitrary name assigned to the boundary.
 
 ### Age (Ma)
 
-
-
+Age assigned to the time unit boundary.
 
 ### Comment
 
+Comment on boundary & age assignment.
 
+[Top](#time-unit)
+# Time Unit: Localities tab
+The **Localities** tab shows all Localities associated with the Time Unit. Click on the ">" button next to a record to view the full record
 
-
-## Updates
+[Top](#time-unit)
+# Time Unit: Updates tab
+The Updates tab shows all updates to data for this record, sorted by date.
