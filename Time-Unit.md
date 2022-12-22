@@ -49,6 +49,13 @@ Age assigned to the time unit boundary.
 
 Comment on boundary & age assignment.
 
+***
+### Buttons
+
+![image](https://user-images.githubusercontent.com/19990676/209136577-8fbab337-b0af-4d2d-aaa4-52d11141101e.png) - select an existing Time Unit Bound [requires user rights].
+
+![image](https://user-images.githubusercontent.com/19990676/209136659-a965498a-edab-4854-82d4-121f63354a6a.png) - create a new Time Unit Bound [requires user rights].
+
 ## Upper Time Unit Bound
 ### ID
 
@@ -65,6 +72,13 @@ Age assigned to the time unit boundary.
 ### Comment
 
 Comment on boundary & age assignment.
+
+***
+### Buttons
+
+![image](https://user-images.githubusercontent.com/19990676/209136577-8fbab337-b0af-4d2d-aaa4-52d11141101e.png) - select an existing Time Unit Bound [requires user rights].
+
+![image](https://user-images.githubusercontent.com/19990676/209136659-a965498a-edab-4854-82d4-121f63354a6a.png) - create a new Time Unit Bound [requires user rights].
 
 [Top](#time-unit)
 # Time Unit: Localities tab
