@@ -28,7 +28,8 @@
 - [[Locality|locality]]
 - [[Species|species]]
 - [[Reference|Reference]]
-- [[Browsing Details|browsing-details]]
+- [[Time Unit|time-unit]]
+- [[Time Bound|time-bound]] (requires user rights)
 - [[Export and Maps|export-and-maps]]
 
 ##### [Return to Index](#index)
