@@ -1,4 +1,4 @@
-##  [Back to Instructions Main page](../#instructions)
+##  [Back to Instructions Main page](https://github.com/nowcommunity/NOW/wiki#instructions)
 
 # Browsing the Database
 
