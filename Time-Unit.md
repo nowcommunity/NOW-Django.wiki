@@ -8,6 +8,8 @@ You can filter the list by entering search terms:
 * use % for wildcard in text fields
 * for numerical search terms use entries like: 10, <10, >10, <=10, >=10, 10...20, 0.3...0.4
 
+You can select a specific Time Unit to view by clicking the Go to record ![image](https://user-images.githubusercontent.com/19990676/209160221-be2dabb4-0739-4741-838e-6bc5fd48a098.png) button next to the Time Unit name. This will take you to the Time Unit details page.
+
 # Time Unit
 Details of the selected Time Unit are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
