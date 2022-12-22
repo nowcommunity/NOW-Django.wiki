@@ -1,3 +1,5 @@
+##  [Back to Instructions Main page](../#instructions)
+
 # Browsing the Database
 
 # Details
