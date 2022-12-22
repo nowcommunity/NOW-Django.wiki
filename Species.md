@@ -7,6 +7,8 @@
 You can filter the list by entering search terms:
 * use % for wildcard in text fields
 
+You can select a specific Species to view by clicking the Go to record ![image](https://user-images.githubusercontent.com/19990676/209160221-be2dabb4-0739-4741-838e-6bc5fd48a098.png) button next to the Species name. This will take you to the Species details page.
+
 # Species
 Details of the selected species are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
