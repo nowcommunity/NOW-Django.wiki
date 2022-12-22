@@ -1,5 +1,13 @@
 ##  [Back to Instructions Main page](https://github.com/nowcommunity/NOW/wiki#instructions)
 
+# Reference List
+![image](https://user-images.githubusercontent.com/19990676/209153248-58f907da-171c-4417-b345-c05aea213675.png)
+
+## Filtering
+You can filter the list by entering search terms:
+* use % for wildcard in text fields
+* for numerical search terms use entries like: 2004, <2004, >2004, <=2004, >=2004, 2004...2005
+
 # Reference
 Details of the selected Reference are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
