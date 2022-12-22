@@ -1,3 +1,5 @@
+##  [Back to Instructions Main page](../#instructions)
+
 # Locality
 Details of the selected locality are displayed in the right window. The total number of records displayed (found set) are those found by the search performed in the list.
 
