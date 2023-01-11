@@ -24,6 +24,7 @@
 - [[Background|Background]]
 
 ### Instructions
+- [[Browsing Details|browsing-details]]
 - [[Browsing Lists|browsing-lists]]
 - [[Locality|locality]]
 - [[Species|species]]
