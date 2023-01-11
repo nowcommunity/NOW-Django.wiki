@@ -24,6 +24,8 @@
 - [[Background|Background]]
 
 ### Instructions
+The contents of these instructions are heavily relying on the [ETE Database Manual](http://www.pantherion.com/dbmanual97/) and we acknowledge the hard work of John Damuth and Members of the Evolution of Terrestrial Ecosystems Consortium.
+
 - [[Browsing Details|browsing-details]]
 - [[Browsing Lists|browsing-lists]]
 - [[Locality|locality]]
