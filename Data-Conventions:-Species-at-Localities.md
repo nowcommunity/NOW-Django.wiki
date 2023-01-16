@@ -1,5 +1,3 @@
-<article class="w3-container">
-          
 <!--Article header -->
 <header style="display:none">
   <h3>Data Conventions - Species at Localities</h3>
@@ -391,6 +389,3 @@
 	</header>
 	<strong>McKenna, M.C. &amp; Bell, S.K.</strong> 2000. <i>Classification of Mammals Above the Species Level</i>. i-xii, 1-631. Columbia University Press.
 </section>
-<!-- End of References -->
-
-        </article>
