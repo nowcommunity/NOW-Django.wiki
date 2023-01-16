@@ -169,6 +169,34 @@ General food-type category.
 
 Detailed food-type category.
 
+**Allowed values:**
+* anim_dom / anim_dom: omnivores, animal food dominant
+* br/gr / br/gr: mixed browser/grazer
+* browse / browse: primarily dicot leaves eaten (=folivore)
+* cortex / cortex: bark
+* exudates / exudates: includes gum, resin, nectar, etc.
+* fr_grass / fr_grass: fresh-grass grazer
+* fr-se-res / fr-se-res: combination of fruit/seed/exudates
+* fruit / fruit
+* gran / gran
+* graze / graze: grazer (>90% grass)
+* h_fruit / h_fruit
+* hard / hard: molluscivores - specialists
+* insect_dom / insect_dom
+* m/bone / m/bone: meat and specialists on bone consumption
+* meat / meat: meat predominant, but take other animal, some plant foods
+* meat_only / meat_only: meat specialists, do not eat other foods
+* mixed / mixed: soft and hard invertebrate food
+* myrmec / myrmec: myrmecophages (ant &amp; termite specialists)
+* plant_dom / plant_dom: omnivores, plant foods dominant
+* roots / roots
+* seeds / seeds
+* soft / soft: soft invertebrate food
+
+**Data Conversions:**
+
+**Diet 3**: used as is, with the recommendation that except for hypothetical, well-founded exceptions, the following should be lumped: soft and hard with mixed; seeds, exudates and fr-se-res with fruit.
+
 ### Relative Fibre Content
 
 Relative content of plant fibre.
@@ -217,9 +245,59 @@ The most general substrate of locomotion.
 
 Specific substrate of terrestrial locomotion, or type of flying.
 
+**Allowed values:**
+* arb_above_br / arboreal, above-branch
+* arb_suspensory / arboreal, below-branch suspensory
+* bipedal_str / bipedal striding
+* cursorial / cursorial:running specialists
+* fast_flight / fast powered flight
+* gen_quad / general, unspecialized quadrupedal
+* glide / short, controlled nonpowered flight, glide angle &lt; 45deg.
+* graviportal / graviportal
+* hover / powered flight  with specializations for hovering
+* k_walk / knuckle-walking
+* parachute / nonpowered flight, glide angle &lt; 45deg.
+* saltatory / jumping, hopping, "ricochetal"
+* s/f_flight / fly slow or fast
+* slow_flight / slow powered flight
+* soar / all types of soaring
+* undulate / undulate
+* sub_curs / sub cursorial
+* hyper_curs / hyper cursorial
+* swim_parax / swim parax
+
+**Data Conventions:**
+
+**Locomotion 2**: use as is, except that semi-fossorial is suppressed (cannot in our opinion be recognised on morphological criteria). We note that small (< 10 kg) "general quadrupeds" (gen_quad) correspond roughly to Peter Andrew's category "semi-arboreal" (small mammals lacking locomotory specialisations for arboreal locomotion but equally able to walk in trees and on the ground).
+
 ### Locomotion 3
 
 The predominant mode of locomotor activity.
+
+**Allowed values:**
+* arb_above_br / arboreal, above-branch
+* arb_suspensory / arboreal, below-branch suspensory
+* bipedal_str / bipedal striding
+* cursorial / cursorial:running specialists
+* fast_flight / fast powered flight
+* gen_quad / general, unspecialized quadrupedal
+* glide / short, controlled nonpowered flight, glide angle &lt; 45deg.
+* graviportal / graviportal
+* hover / powered flight  with specializations for hovering
+* k_walk / knuckle-walking
+* parachute / nonpowered flight, glide angle &lt; 45deg.
+* saltatory / jumping, hopping, "ricochetal"
+* s/f_flight / fly slow or fast
+* slow_flight / slow powered flight
+* soar / all types of soaring
+* undulate / undulate
+* sub_curs / sub cursorial
+* hyper_curs / hyper cursorial
+* swim_parax / swim paradox
+
+**Data Conventions:**
+
+**Locomotion 3**: The value cursorial should be reserved for forms with joints restricted to movement in the anteroposterior plane. More agile ungulates with more laterally mobile limbs should be classified as gen_quad (general quadruped). Remember that goats can climb trees! With increasing size, this category grades into graviportal.
 
 ### Activity
 
