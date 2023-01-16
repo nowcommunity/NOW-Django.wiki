@@ -1,16 +1,4 @@
-<!--Article header -->
-<header style="display:none">
-  <h3>Data Conventions - Species at Localities</h3>
-</header>
-<!--End of article header -->
-<!-- Species at Localities -->
-<section class="w3-container">
-  
-  <header class="w3-container">
-    <h3>Species at Localities</h3>
-  </header>
-  <p>
-    As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">McKenna &amp; Bell's</a><i>Classification of Mammals Above the Species Level</i>, except for Muridae for which we use McKenna &amp; Bell's classification with the modifications suggested by <a href=/static/now/pdf/Muridae_tentative.pdf target="_blank">Hans de Bruijn</a>.
+As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">McKenna &amp; Bell's</a><i>Classification of Mammals Above the Species Level</i>, except for Muridae for which we use McKenna &amp; Bell's classification with the modifications suggested by <a href=/static/now/pdf/Muridae_tentative.pdf target="_blank">Hans de Bruijn</a>.
   </p>
   <br>
   <p>
