@@ -1,0 +1,396 @@
+<article class="w3-container">
+          
+<!--Article header -->
+<header style="display:none">
+  <h3>Data Conventions - Species at Localities</h3>
+</header>
+<!--End of article header -->
+<!-- Species at Localities -->
+<section class="w3-container">
+  
+  <header class="w3-container">
+    <h3>Species at Localities</h3>
+  </header>
+  <p>
+    As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">McKenna &amp; Bell's</a><i>Classification of Mammals Above the Species Level</i>, except for Muridae for which we use McKenna &amp; Bell's classification with the modifications suggested by <a href=/static/now/pdf/Muridae_tentative.pdf target="_blank">Hans de Bruijn</a>.
+  </p>
+  <br>
+  <p>
+    The most common function performed in NOW is inputting taxon lists into localities. If the locality in question is not in NOW yet, please follow the instructions under <a href="/now/locality_notes/">Localities</a> first. When entering taxon lists into a locality, the primary assumption is that all the species already exist in the database, and can be added into the locality with the <strong>'Select species'</strong> function. For these species, please follow the rules and examples below.</p>
+    <br>
+    <p>
+      However, in some cases, all of the species do not exist in the database yet, usually because they are informal or recently established species. For such species, use the <strong>'Add new species'</strong> function, and follow the guidelines under <a href="/now/taxonomy/">Taxonomic Fields</a> for correctly entering the taxonomic information of the new species. Then follow these instructions for the occurrence of taxa at the locality you are adding.
+  </p>
+
+  <section class="w3-container">
+    <header class="w3-container">
+      <h4>Fields</h4>
+    </header>
+    The fields explained below can be found in the Locality > <strong>Species</strong> tab for all species at a locality, and in the Species > <strong>Loc-Sp Info</strong> tab for all locality occurrences of a specific species.
+    <table class="w3-table-all now-table-all">
+      <tbody>
+        <tr>
+          <td id="tab_ID_status" style="vertical-align:middle"><strong>ID Status</strong>
+          </td>
+          <td>
+            Indicates an uncertain identification and therefore an uncertain occurrence of the taxon at a particular locality so is an attribute of the species-locality relationship. Usually, the ID status is blank.<br><br>
+            <strong>Valid entries are:</strong><br>
+            <i class="fas fa-caret-right"></i> family id uncertain<br>
+            <i class="fas fa-caret-right"></i> genus id uncertain<br>
+            <i class="fas fa-caret-right"></i> species id uncertain<br>
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align:middle"><strong>Additional Info</strong></td>
+          <td id="tab_Add_Info">
+            Additional Info field can be used to record locality related species information that cannot be recorded in any other field but might be important for other users to know:
+            <br><br><i class="fas fa-caret-right"></i> Taxonomic devices like 'cf.', 'aff.', 'ex gr.' no longer exist as such in the database, but have instead become attributes of individual occurrences of the taxon, indicated by ID status (or attributes of all instances of the taxon, indicated by <a href="/now/taxonomy/#tab_Tax_status">taxonomic status</a>). Use 'Additional Info' in these cases to record what was written in the original document
+            <br><br><i class="fas fa-caret-right"></i>'Additional Info' can contain historical information, for example, 'Suidae indet. in older references' or 'previous ID S. splendens incorrect'.
+            <br><br><i class="fas fa-caret-right"></i>You can also enter subspecies names into the &#39;Additional Info&#39; field (this is preferred over creating a new species entry with a subspecies in the &#39;Unique ID&#39; field)
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align:middle"><strong>Source Name</strong></td>
+          <td id="tab_Source_Name">
+            This information should be recorded for localities where the reference literature lists a species with a junior synonym name. For example:
+            <br>
+            <br>
+            Reference literature lists the species <i>Listriodon mongoliensis</i> present, but this taxon is recognized by the name of <i>Listriodon splendens</i> in the NOW database. In this case, the taxon will be listed as Listriodon splendens in the Locality species list, but Listriodon mongoliensis will be recorded in the 'Source Name' field.
+            <br>
+            <br>
+            If a comment '*from merge' appears in the 'Source Name' field after the junior synonym name, this means it was automatically transferred there when two (or more) species were recognized as synonymous during taxonomic updates of the NOW database (and the locality in question listed the junior synonym name).
+            <br>
+            <br>
+            <strong>NOTE:</strong> Source Name field was added to NOW in December 2011, so this field will be empty in localities which have not been updated recently.
+          </td>
+        </tr>
+        <tr>
+          <td style="vertical-align:middle"><strong>Other</strong></td>
+          <td id="tab_Other">This information can be added for localities where it is available - it is very valuable but optional:
+            <br>
+            <br>
+            <strong>nis</strong> = number of identified specimens
+            <br>
+            <strong>pct</strong> = percent
+            <br>
+            <strong>quad</strong> = quadrate count
+            <br>
+            <strong>mni</strong> = minimum number of individuals
+            <br>
+            <strong>qu</strong> = qualitative
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="w3-container">
+    <header class="w3-container">
+      <h4 id="ExamplesSpeciesLocalities">Examples &ndash; Species at Localities</h4>
+    </header>
+    <section class="w3-container w3-responsive">
+      <header class="w3-container">
+        <h5 id="UncertainOccTax">The uncertain occurrence of a taxon</h5>
+        NOTE: ideally, where the identification of a taxon is uncertain (meaning the occurrence of the taxon at a certain locality is uncertain), it should not be entered in the database. However, when such taxa are entered for some good reason, this is the accepted style.
+      </header>
+      <table class="w3-table-all now-table-all">
+        <tbody>
+          <tr>
+            <td colspan="5" rowspan="1"><strong>Species</strong></td>
+            <td><strong>Species At Locality</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Family</strong></td>
+            <td><strong>Subfamily</strong></td>
+            <td><strong>Genus</strong></td>
+            <td><strong>Species</strong></td>
+            <td><strong>Unique</strong></td>
+            <td><strong>ID Status</strong></td>
+          </tr>
+          <tr>
+            <td colspan="6" rowspan="1">
+              <br>
+              <strong>Situation:</strong> uncertain occurrence of species at a locality
+              <br>
+              <strong>May appear in literature as:</strong> <i>Amphicyon</i> cf.
+              <i>major</i>, cf. <i>Amphicyon major</i>,
+              <i>Amphicyon</i> aff. <i>major</i>,
+              <i>Amphicyon</i> ex gr. <i>major</i>
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyonidae</td>
+            <td>Amphicyoninae</td>
+            <td>Amphicyon</td>
+            <td>major</td>
+            <td>-</td>
+            <td>species id uncertain</td>
+          </tr>
+          <tr>
+            <td colspan="6" rowspan="1">
+              <br>
+              <strong>Situation:</strong> uncertain occurrence of genus at a locality
+              <br>
+              <strong>May appear in literature as:</strong> cf. <i>Amphicyon</i> sp., cf.
+              <i>Amphicyon</i> indet., cf. <i>Amphicyon</i>, ?
+              <i>Amphicyon</i>
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyonidae</td>
+            <td>Amphicyoninae</td>
+            <td>Amphicyon</td>
+            <td>indet</td>
+            <td>-</td>
+            <td>genus id uncertain</td>
+          </tr>
+          <tr>
+            <td colspan="6" rowspan="1">
+              <br>
+              <strong>Situation:</strong> uncertain occurrence of a family at a locality
+              <br>
+              <strong>May appear in literature as:</strong> cf. Felidae indet. indet.
+            </td>
+          </tr>
+          <tr>
+            <td>Felidae</td>
+            <td>&nbsp;</td>
+            <td>indet.</td>
+            <td>indet.</td>
+            <td>-</td>
+            <td>family id uncertain</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <br>
+    <section class="w3-container w3-responsive" id="UncertainOccTax_TwoSpecies">
+      <header class="w3-container">
+        <h5>The uncertain occurrence of a taxon - Additional info</h5>
+        Additional Info field can be used to record information when there is uncertainty between two possible species at a locality.
+      </header>
+      <table class="w3-table-all now-table-all">
+        <tbody>
+          <tr>
+            <td colspan="4" rowspan="1"><strong>Species</strong></td>
+            <td><strong>Species At Locality</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Genus</strong></td>
+            <td><strong>Species</strong></td>
+            <td><strong>Unique</strong></td>
+            <td><strong>Taxonomic Status</strong></td>
+            <td><strong>Additional Info</strong></td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> <i>Amphicyon major</i> cf. <i>steinheimensis</i> in the literature - if the intention is species <i>major</i> or <u>possibly</u> species
+              <i>steinheimensis</i>
+              <br>
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyon</td>
+            <td>major</td>
+            <td>-</td>
+            <td>-</td>
+            <td>A. major cf. steinheimensis</td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> <i>Amphicyon major</i> / <i>steinheimensis</i> in the literature - if the intention is species <i>major</i> or species <i>steinheimensis</i> (both as likely, <u>neither</u> is preferred)
+              <br>
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyon</td>
+            <td>indet</td>
+            <td>-</td>
+            <td>-</td>
+            <td>A. major/steinheimensis</td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> Uncertain genus, species unknown, <i>Amphicyon</i>/<i>Cynelos</i> indet in literature
+              <br>
+            </td>
+          </tr>
+          <tr>
+            <td>indet</td>
+            <td>indet</td>
+            <td>-</td>
+            <td>-</td>
+            <td>Amphicyon/Cynelos indet</td>
+          </tr>
+        </tbody>
+      </table>
+      <br>
+      <strong>NOTE</strong>: In a few recognised cases, two similar but separate species may not be possible to tell apart (for example, not just from dental material). Where the taxon is thus indeterminate but limited to two known species, and <u>this is a regular occurrence</u>, the species may be entered into NOW as a new species entry. Please see an
+      <a href="/now/taxonomy/#TwoTaxa_Regular">example</a> under 'Proper use of Taxonomic fields'.
+    </section>
+    <section class="w3-container w3-responsive">
+      <header class="w3-container">
+        <h4 id="UncertainOccAssig">The uncertain occurrence of a taxon with uncertain taxonomic assignment</h4>
+        The fields explained below can be found in the Locality > <strong>Species</strong> tab for all species at a locality, and in the Species > <strong>Loc-Sp Info</strong> tab for all locality occurrences of a specific species.
+      </header>
+      <table class="w3-table-all now-table-all">
+        <tbody>
+          <tr>
+            <td colspan="4" rowspan="1"><strong>Species</strong></td>
+            <td><strong>Species At Locality</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Genus</strong></td>
+            <td><strong>Species</strong></td>
+            <td><strong>Unique</strong></td>
+            <td><strong>Taxonomic Status</strong></td>
+            <td><strong>ID Status</strong></td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> uncertain occurrence of species at a locality
+              <br>
+              <strong>May appear in literature as:</strong> cf. <i>Amphicyon</i> cf. <i>steinheimensis</i>, ?
+              <i>Amphicyon</i> aff. <i>steinheimensis</i>, "<i>Amphicyon</i>" ?<i>steinheimensis</i>
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyon</td>
+            <td>steinheimensis</td>
+            <td>-</td>
+            <td>genus attrib of species uncertain</td>
+            <td>species id uncertain</td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> uncertain occurrence of unnamed species at a locality Stockholm
+              <br>
+              <strong>May appear in literature as: </strong>cf. <i>Lynx</i> sp.1
+            </td>
+          </tr>
+          <tr>
+            <td>Lynx</td>
+            <td>sp.</td>
+            <td>Stockholm 1</td>
+            <td>informal species</td>
+            <td>species id uncertain</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <br>
+    <section class="w3-container w3-responsive">
+      <header class="w3-container">
+        <h5 id="LocSubspecies">When a subspecies is listed for a taxon</h5>
+      </header>
+      <table class="w3-table-all now-table-all">
+        <tbody>
+          <tr>
+            <td colspan="4" rowspan="1"><strong>Species</strong></td>
+            <td><strong>Species At Locality</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Genus</strong></td>
+            <td><strong>Species</strong></td>
+            <td><strong>Unique</strong></td>
+            <td><strong>Taxonomic Status</strong></td>
+            <td><strong>Additional Info</strong></td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> a subspecies is listed for the species in the literature
+              <br>
+              <strong>May appear in literature as:</strong><i> Amphicyon steinheimensis kurteni</i>, <i>Amphicyon steinheimensis arcticus</i>, etc.
+          </tr>
+          <tr>
+            <td>Amphicyon</td>
+            <td>steinheimensis</td>
+            <td>-</td>
+            <td>-</td>
+            <td>subspecies: kurteni</td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> a possible subspecies is listed for the species in the literature
+              <br>
+              <strong>May appear in literature as:</strong> <i>Amphicyon steinheimensis</i> cf. <i>kurteni</i>, <i>Amphicyon steinheimensis </i> cf. <i> arcticus</i>, etc.
+            </td>
+          </tr>
+          <tr>
+            <td>Amphicyon</td>
+            <td>steinheimensis</td>
+            <td>-</td>
+            <td>-</td>
+            <td>subspecies: cf. kurteni</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <br>
+    <section class="w3-container w3-responsive">
+      <header class="w3-container">
+        <h5 id="SynTaxName">When a synonymous name is listed in the literature</h5>
+      </header>
+      <table class="w3-table-all now-table-all">
+        <tbody>
+          <tr>
+            <td colspan="4" rowspan="1"><strong>Species</strong></td>
+            <td><strong>Species At Locality</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Genus</strong></td>
+            <td><strong>Species</strong></td>
+            <td><strong>Unique</strong></td>
+            <td><strong>Taxonomic Status</strong></td>
+            <td><strong>Source Name</strong></td>
+          </tr>
+          <tr>
+            <td colspan="5" rowspan="1">
+              <br>
+              <strong>Situation:</strong> a synonymous name is listed for the species in the literature
+              <br>
+              <strong>May appear in literature as:</strong><i> Rhinocerus mercki</i>, which is listed as a synonym of <i>Stephanorhinus kirchbergensis</i> in NOW
+            </td>
+          </tr>
+          <tr>
+            <td>Stephanorhinus</td>
+            <td>kirchbergensis</td>
+            <td>-</td>
+            <td>-</td>
+            <td>Rhinocerus mercki</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </section>
+</section>
+<!-- End of Species at Localities -->
+<!-- Links to -->
+<section class="w3-container w3-responsive">
+	<header>
+		<h3>Links to</h3>
+	</header>
+	<ul>
+    <li>Proper use of <a href="/now/taxonomy/">Taxonomic Fields</a></li>
+    <li>Notes on<a href="/now/species_notes/"> the description of species</a></li>
+    <li>Notes on<a href="/now/locality_notes/"> the description of localities</a></li>
+    <li><a href="/now/data_entry_practices/">Data entry practices</a></li>
+	</ul>
+</section>
+<!-- End of Links to -->
+<!-- References -->
+<section class="w3-container w3-responsive">
+	<header>
+		<h3 id="McKennaBell">References</h3>
+	</header>
+	<strong>McKenna, M.C. &amp; Bell, S.K.</strong> 2000. <i>Classification of Mammals Above the Species Level</i>. i-xii, 1-631. Columbia University Press.
+</section>
+<!-- End of References -->
+
+        </article>
