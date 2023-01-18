@@ -1,18 +1,14 @@
-As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">McKenna &amp; Bell's</a><i>Classification of Mammals Above the Species Level</i>, except for Muridae for which we use McKenna &amp; Bell's classification with the modifications suggested by <a href=/static/now/pdf/Muridae_tentative.pdf target="_blank">Hans de Bruijn</a>.
-  </p>
-  <br>
-  <p>
-    The most common function performed in NOW is inputting taxon lists into localities. If the locality in question is not in NOW yet, please follow the instructions under <a href="/now/locality_notes/">Localities</a> first. When entering taxon lists into a locality, the primary assumption is that all the species already exist in the database, and can be added into the locality with the <strong>'Select species'</strong> function. For these species, please follow the rules and examples below.</p>
-    <br>
-    <p>
-      However, in some cases, all of the species do not exist in the database yet, usually because they are informal or recently established species. For such species, use the <strong>'Add new species'</strong> function, and follow the guidelines under <a href="/now/taxonomy/">Taxonomic Fields</a> for correctly entering the taxonomic information of the new species. Then follow these instructions for the occurrence of taxa at the locality you are adding.
-  </p>
+As a guideline NOW uses the taxonomy of **McKenna &amp; Bell's** _Classification of Mammals Above the Species Level_, except for Muridae for which we use McKenna &amp; Bell's classification with the modifications suggested by [Hans de Bruijn](https://nowdatabase.org/static/now/pdf/Muridae_tentative.pdf)
+
+The most common function performed in NOW is inputting taxon lists into localities. If the locality in question is not in NOW yet, please follow the instructions under **Localities** first. When entering taxon lists into a locality, the primary assumption is that all the species already exist in the database, and can be added into the locality with the **'Select species'** function. For these species, please follow the rules and examples below.
+
+However, in some cases, all of the species do not exist in the database yet, usually because they are informal or recently established species. For such species, use the <strong>'Add new species'</strong> function, and follow the guidelines under [[Taxonomic Fields|Data-Conventions:-Taxonomic-Fields]] for correctly entering the taxonomic information of the new species. Then follow these instructions for the occurrence of taxa at the locality you are adding.
 
   <section class="w3-container">
     <header class="w3-container">
       <h4>Fields</h4>
     </header>
-    The fields explained below can be found in the Locality > <strong>Species</strong> tab for all species at a locality, and in the Species > <strong>Loc-Sp Info</strong> tab for all locality occurrences of a specific species.
+    The fields explained below can be found in the Locality > **Species** tab for all species at a locality, and in the Species > **Loc-Sp Info** tab for all locality occurrences of a specific species.
     <table class="w3-table-all now-table-all">
       <tbody>
         <tr>
@@ -30,7 +26,7 @@ As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">
           <td style="vertical-align:middle"><strong>Additional Info</strong></td>
           <td id="tab_Add_Info">
             Additional Info field can be used to record locality related species information that cannot be recorded in any other field but might be important for other users to know:
-            <br><br><i class="fas fa-caret-right"></i> Taxonomic devices like 'cf.', 'aff.', 'ex gr.' no longer exist as such in the database, but have instead become attributes of individual occurrences of the taxon, indicated by ID status (or attributes of all instances of the taxon, indicated by <a href="/now/taxonomy/#tab_Tax_status">taxonomic status</a>). Use 'Additional Info' in these cases to record what was written in the original document
+            <br><br><i class="fas fa-caret-right"></i> Taxonomic devices like 'cf.', 'aff.', 'ex gr.' no longer exist as such in the database, but have instead become attributes of individual occurrences of the taxon, indicated by ID status (or attributes of all instances of the taxon, indicated by **taxonomic status**. Use 'Additional Info' in these cases to record what was written in the original document
             <br><br><i class="fas fa-caret-right"></i>'Additional Info' can contain historical information, for example, 'Suidae indet. in older references' or 'previous ID S. splendens incorrect'.
             <br><br><i class="fas fa-caret-right"></i>You can also enter subspecies names into the &#39;Additional Info&#39; field (this is preferred over creating a new species entry with a subspecies in the &#39;Unique ID&#39; field)
           </td>
@@ -213,8 +209,7 @@ As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">
         </tbody>
       </table>
       <br>
-      <strong>NOTE</strong>: In a few recognised cases, two similar but separate species may not be possible to tell apart (for example, not just from dental material). Where the taxon is thus indeterminate but limited to two known species, and <u>this is a regular occurrence</u>, the species may be entered into NOW as a new species entry. Please see an
-      <a href="/now/taxonomy/#TwoTaxa_Regular">example</a> under 'Proper use of Taxonomic fields'.
+      <strong>NOTE</strong>: In a few recognised cases, two similar but separate species may not be possible to tell apart (for example, not just from dental material). Where the taxon is thus indeterminate but limited to two known species, and <u>this is a regular occurrence</u>, the species may be entered into NOW as a new species entry. Please see an **example** 'Proper use of Taxonomic fields'.
     </section>
     <section class="w3-container w3-responsive">
       <header class="w3-container">
@@ -357,23 +352,10 @@ As a guideline NOW uses the taxonomy of <a href="/now/conventions/#McKennaBell">
   </section>
 </section>
 <!-- End of Species at Localities -->
-<!-- Links to -->
-<section class="w3-container w3-responsive">
-	<header>
-		<h3>Links to</h3>
-	</header>
-	<ul>
-    <li>Proper use of <a href="/now/taxonomy/">Taxonomic Fields</a></li>
-    <li>Notes on<a href="/now/species_notes/"> the description of species</a></li>
-    <li>Notes on<a href="/now/locality_notes/"> the description of localities</a></li>
-    <li><a href="/now/data_entry_practices/">Data entry practices</a></li>
-	</ul>
-</section>
-<!-- End of Links to -->
-<!-- References -->
-<section class="w3-container w3-responsive">
-	<header>
-		<h3 id="McKennaBell">References</h3>
-	</header>
-	<strong>McKenna, M.C. &amp; Bell, S.K.</strong> 2000. <i>Classification of Mammals Above the Species Level</i>. i-xii, 1-631. Columbia University Press.
-</section>
+
+### Links to
+- [[Background|Background]]
+- [[Taxonomic Fields|Data-Conventions:-Taxonomic-Fields]]
+
+### References
+McKenna, M.C. &amp; Bell, S.K. 2000. Classification of Mammals Above the Species Level. i-xii, 1-631. Columbia University Press.
