@@ -8,7 +8,7 @@ However, in some cases, all of the species do not exist in the database yet, usu
     <header class="w3-container">
       <h4>Fields</h4>
     </header>
-    The fields explained below can be found in the Locality > **Species** tab for all species at a locality, and in the Species > **Loc-Sp Info** tab for all locality occurrences of a specific species.
+    The fields explained below can be found in the Locality > Species tab for all species at a locality and in the Species > Loc-Sp Info tab for all locality occurrences of a specific species.
     <table class="w3-table-all now-table-all">
       <tbody>
         <tr>
@@ -358,4 +358,4 @@ However, in some cases, all of the species do not exist in the database yet, usu
 - [[Taxonomic Fields|Data-Conventions:-Taxonomic-Fields]]
 
 ### References
-McKenna, M.C. &amp; Bell, S.K. 2000. Classification of Mammals Above the Species Level. i-xii, 1-631. Columbia University Press.
+**McKenna, M.C. &amp; Bell, S.K.** 2000. _Classification of Mammals Above the Species Level._ i-xii, 1-631. Columbia University Press.
