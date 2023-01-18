@@ -161,9 +161,21 @@ The **Diet** tab contains information on [Diet](#species-diet).
 
 Most general food-type category.
 
+**Allowed values:**
+* a / animal
+* o / omnivore
+* p / plant
+
 ### Diet 2
 
 General food-type category.
+
+**Allowed values:**
+* carnivore / carnivore
+* herbivore / herbivore
+* invert / invertebrate
+* omnivore / omnivore
+* piscivore / piscivore
 
 ### Diet 3
 
@@ -201,21 +213,41 @@ Detailed food-type category.
 
 Relative content of plant fibre.
 
+**Allowed values:**
+* h / high
+* l / low
+* m / medium
+
 ### Selectivity
 
 The degree to which the animal is selective in its diet, relative to others within the same general dietary type (as defined by the Diet 1-3 fields).
+
+**Allowed values:**
+* s / selective
+* u / unselective
 
 ### Digestion
 
 For herbivores, type of digestion.
 
+**Allowed values:**
+* fg / foregut fermenter
+* hg / hindgut fermenter
+* ru / ruminant
+
 ### Hunt/Forage
 
 Hunting mode for carnivores.
 
+**Allowed values:**
+* ambush / ambush
+* dig / dig
+* pounce/p / pounce/pursuit
+* pursuit / pursuit
+
 [Top](#species)
 # Species Locomotion
-The **Locomotion** tab contains information on [Locomotion](#species-locomotion).
+The **Locomotion** tab contains information on [Feeding Habitat](#feeding-habitat), [Shelter Habitat](#shelter-habitat) and [Locomotion](#locomotion).
 
 [Top](#species)
 ## Feeding Habitat
@@ -223,48 +255,72 @@ The **Locomotion** tab contains information on [Locomotion](#species-locomotion)
 
 General habitat where the species feeds.
 
+**Allowed values:**
+* ae / aerial
+* aq / aquatic
+* sa / semi-aquatic
+* te / terrestrial
+
 ### Feeding Habitat 2
 
 Detailed terrestrial feeding habitat.
+
+**Allowed values:**
+* aerial / aerial: feeds primarily while in flight
+* aquatic / aquatic: feeds primarily while submerged or at water surface
+* arb/surf / arb/surf: feeds on ground and on trunk, lower branches, or even canopy of trees
+* canopy / canopy: feeds in the trees, never on ground
+* caves / caves
+* surface / surface: feeds only on ground surface
+* u_ground / u_ground: feeds primarily underground
 
 ## Shelter Habitat
 ### Shelter Habitat 1
 
 General habitat where the species shelters.
 
+**Allowed values:**
+* ae / aerial
+* aq / aquatic
+* sa / semi-aquatic
+* te / terrestrial
+
 ### Shelter Habitat 2
 
 Detailed terrestrial shelter habitat.
+
+**Allowed values:**
+* aquatic / aquatic: shelters under or at water surface
+* arb/surf / arb/surf: shelters on ground or on trunk, lower branches of trees
+* canopy / canopy: shelters in the trees, never on ground
+* caves / caves
+* surface / surface: shelters only on ground surface
+* u_ground / u_ground: shelters primarily underground
 
 ## Locomotion
 ### Locomotion 1
 
 The most general substrate of locomotion.
 
+**Allowed values:**
+* ae / aerial
+* aq / aquatic
+* sa / semi-aquatic
+* te / terrestrial
+
 ### Locomotion 2
 
 Specific substrate of terrestrial locomotion, or type of flying.
 
 **Allowed values:**
-* arb_above_br / arboreal, above-branch
-* arb_suspensory / arboreal, below-branch suspensory
-* bipedal_str / bipedal striding
-* cursorial / cursorial:running specialists
-* fast_flight / fast powered flight
-* gen_quad / general, unspecialized quadrupedal
-* glide / short, controlled nonpowered flight, glide angle &lt; 45deg.
-* graviportal / graviportal
-* hover / powered flight  with specializations for hovering
-* k_walk / knuckle-walking
-* parachute / nonpowered flight, glide angle &lt; 45deg.
-* saltatory / jumping, hopping, "ricochetal"
-* s/f_flight / fly slow or fast
-* slow_flight / slow powered flight
-* soar / all types of soaring
-* undulate / undulate
-* sub_curs / sub cursorial
-* hyper_curs / hyper cursorial
-* swim_parax / swim parax
+* aerial / aerial
+* arboreal / arboreal
+* fossorial / fossorial
+* npow_flight / non-powered flight
+* pow_flight / powered flight
+* scansorial / scansorial
+* semi-fossorial / semi-fossorial
+* surficial / surficial
 
 **Data Conventions:**
 
@@ -303,6 +359,11 @@ The predominant mode of locomotor activity.
 
 Activity period inferred for the species.
 
+**Allowed values:**
+* c / crepuscular
+* d / diurnal
+* n / nocturnal
+
 [Top](#species)
 # Species Size
 The **Size** tab contains information on [Size](#size), [Sexual Dimorphism](#sexual-dimorphism), and [Population](#population).
@@ -321,19 +382,38 @@ Average adult brain mass for the species.
 
 A crude description of the overall body length of adults of the species.
 
+**Allowed values:**
+* <10cm / <10cm
+* 10cm-1m / 10cm-1m
+* 1m-2m / 1m-2m
+* 2m-5m / 2m-5m
+* >5m / >5m
+
 ## Sexual Dimorphism
 ### Sexual Dimorphism - Size
 
 The existence of sexual dimorphism in overall size.
 
+**Allowed values:**
+* y / yes
+* n / no
+
 ### Sexual Dimorphism - Display
 
 The existence of sexual dimorphism in display structures.
+
+**Allowed values:**
+* y / yes
+* n / no
 
 ## Population
 ### Population Structure
 
 Indicates whether a species is solitary or social.
+
+**Allowed values:**
+* soc / social
+* sol / solitary
 
 [Top](#species)
 # Species Teeth
@@ -345,9 +425,45 @@ The **Teeth** tab contains information on [Teeth](#teeth).
 
 A description of tooth crown morphology, for multicusped teeth.
 
+**Allowed values:**
+* bil / bil: bilophodont
+* bll / bll: bucco-lingual single row of cusps
+* blm / blm: buno-lamellar
+* bun / bun: bunodont
+* bus / bus: bunoselenodont
+* col / col: columnar
+* csc / csc: carnassial shear + crushing postcanines
+* cso / cso: carnassial shear w/ other postcanine functions
+* csp / csp: carnassial shear primary
+* cyl / cyl: cylindrical
+* dil / dil: dilambdodont
+* ect / ect: ectolophodont (ectoloph dominant edge)
+* edt / edt: edentulous
+* lam / lam: lamellar
+* lss / lss: leaf-shaped, serrated
+* md1 / md1: mesio-distal single row of cusps
+* mdp / mdp: mesio-distal multiple rows of cusps
+* plo / plo: plagiolophodont (flat trilophodonts)
+* qtb / qtb: quadritubercular
+* sel / sel: selenodont (general)
+* tri / tri: simple tritubercular
+* zal / zal: zalambdodont
+
 ### Hypsodonty
 
 A measure of tooth crown height (hypsodonty).
+
+**Allowed values:**
+* bra / brachydont
+* mes / mesodont
+* hyp / hypsodont
+* hys / hypselodont
+* trp / tooth replacement
+* tpl / tooth plates
+
+**Data Conversions:**
+
+**Hypsodonty**: Use as is. In doubtful cases select the lower value. 
 
 ### Horizodonty
 
@@ -359,6 +475,10 @@ A measure of tooth crown height (hypsodonty).
 ### Symphyseal Mobility
 
 Whether or not the symphysis is mobile.
+
+**Allowed values:**
+* y / yes
+* n / no
 
 ### Relative Blade Length of Lower Carnassial
 
@@ -372,21 +492,54 @@ Autogenerated five-letter alphanumeric code. Calculated using the next five fiel
 
 As per Jernvall, et al. (1996). 
 
+**Allowed values:**
+* R / R
+* S / S
+* L / L
+
 ### Buccal cusp count
 
 As per Jernvall, et al. (1996). 
 
-### Lingual cusp count[Dropdown]
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+* 2 / 2
+* 3 / 3
+* M / M
+
+### Lingual cusp count
 
 As per Jernvall, et al. (1996). 
+
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+* 2 / 2
+* 3 / 3
+* M / M
 
 ### Longitudinal loph count
 
 As per Jernvall, et al. (1996). 
 
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+* 2 / 2
+* 3 / 3
+* M / M
+
 ### Transverse loph count
 
 As per Jernvall, et al. (1996). 
+
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+* 2 / 2
+* 3 / 3
+* M / M
 
 ### Functional Crown Type
 
@@ -397,33 +550,51 @@ The original set of FCT (Functional Crown Types) included seven variables: hypso
 
 As per Žliobaitė, et al., (2016).
 
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+
 ### Presence of obtuse or basin-like lophs (OL)
 
 As per Žliobaitė, et al., (2016).
+
+**Allowed values:**
+* 0 / 0
+* 1 / 1
 
 ### Structural fortification of cusps (SF)
 
 As per Žliobaitė, et al., (2016).
 
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+
 ### Occlusal topography (OT)
 
 As per Žliobaitė, et al., (2016).
+
+**Allowed values:**
+* 0 / 0
+* 1 / 1
 
 ### Coronal cementum (CM)
 
 As per Žliobaitė, et al., (2016).
 
-### Mesowear
+**Allowed values:**
+* 0 / 0
+* 1 / 1
+
+### Mesowear Type
 
 Be sure that you are reporting mesowear value for an individual species, not for a Locality Species.
 
-### Type
-
 **Allowed values:**
-* abr/Abrasion-dominated
-* mix/Mixed-dominated
-* att/Attrition-dominated
-* unw/Unworn
+* abr / Abrasion-dominated
+* mix / Mixed-dominated
+* att / Attrition-dominated
+* unw / Unworn
 
 ### Cusp Relief Low (OR%)
 
