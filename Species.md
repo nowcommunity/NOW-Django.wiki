@@ -191,7 +191,7 @@ Detailed food-type category.
 * fr-se-res / fr-se-res: combination of fruit/seed/exudates
 * fruit / fruit
 * gran / gran
-* graze / graze: grazer (>90% grass)
+* graze / graze: grazer (&gt;90% grass)
 * h_fruit / h_fruit
 * hard / hard: molluscivores - specialists
 * insect_dom / insect_dom
@@ -324,7 +324,7 @@ Specific substrate of terrestrial locomotion, or type of flying.
 
 **Data Conventions:**
 
-**Locomotion 2**: use as is, except that semi-fossorial is suppressed (cannot in our opinion be recognised on morphological criteria). We note that small (< 10 kg) "general quadrupeds" (gen_quad) correspond roughly to Peter Andrew's category "semi-arboreal" (small mammals lacking locomotory specialisations for arboreal locomotion but equally able to walk in trees and on the ground).
+**Locomotion 2**: use as is, except that semi-fossorial is suppressed (cannot in our opinion be recognised on morphological criteria). We note that small (&lt; 10 kg) "general quadrupeds" (gen_quad) correspond roughly to Peter Andrew's category "semi-arboreal" (small mammals lacking locomotory specialisations for arboreal locomotion but equally able to walk in trees and on the ground).
 
 ### Locomotion 3
 
@@ -383,11 +383,11 @@ Average adult brain mass for the species.
 A crude description of the overall body length of adults of the species.
 
 **Allowed values:**
-* <10cm / <10cm
+* &lt;10cm / &lt;10cm
 * 10cm-1m / 10cm-1m
 * 1m-2m / 1m-2m
 * 2m-5m / 2m-5m
-* >5m / >5m
+* &gt;5m / &gt;5m
 
 ## Sexual Dimorphism
 ### Sexual Dimorphism - Size
