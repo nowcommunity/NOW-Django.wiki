@@ -1,4 +1,4 @@
-The primary assumption is that species already exist in the database, so before creating a new species entry, always check whether the species is in the database already! If this is the case, please follow the instructions under <a href="/now/species_at_localities/">Species at Localities </a> for how to add the species to your desired location. However, if the species in question really is missing from the database, for example, it is a recently established species, from an area previously not included in the database, or an informal species, please follow the taxonomic conventions outlined below.
+The primary assumption is that species already exist in the database, so before creating a new species entry, always check whether the species is in the database already! If this is the case, please follow the instructions under [[Species at Localities|Data-Conventions:-Species-at-Localities]] for how to add the species to your desired location. However, if the species in question really is missing from the database, for example, it is a recently established species, from an area previously not included in the database, or an informal species, please follow the taxonomic conventions outlined below.
   </header>
   <br>
   <table class="w3-table-all now-table-all">
@@ -507,24 +507,10 @@ The primary assumption is that species already exist in the database, so before 
   <!-- End of Taxonomic Examples - Two similar but separate species -->
 </section>
 <!-- End of Taxonomic Examples -->
-<!-- Links to -->
-<section class="w3-container w3-responsive">
-	<header>
-		<h3>Links to</h3>
-	</header>
-	<ul>
-		<li><a href="/now/species_at_localities/">Species at Localities</a></li>
-		<li>Notes on<a href="/now/species_notes/"> the description of species</a></li>
-		<li>Notes on<a href="/now/locality_notes/"> the description of localities</a></li>
-		<li><a href="/now/data_entry_practices/">Data entry practices</a></li>
-	</ul>
-</section>
-<!-- End of Links to -->
-<!-- References -->
-<section class="w3-container w3-responsive">
-	<header>
-		<h3 id="McKennaBell">References</h3>
-	</header>
-	<strong>McKenna, M.C. &amp; Bell, S.K.</strong> 2000. <i>Classification of Mammals Above the Species Level</i>. i-xii, 1-631. Columbia University Press.
-</section>
-<!-- End of References -->
+
+### Links to
+- [[Background|Background]]
+- [[Species at Localities|Data-Conventions:-Species-at-Localities]]
+
+### References
+McKenna, M.C. &amp; Bell, S.K. 2000. Classification of Mammals Above the Species Level. i-xii, 1-631. Columbia University Press.
