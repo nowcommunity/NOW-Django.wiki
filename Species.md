@@ -144,7 +144,7 @@ The **Synonyms** tab contains information on [Synonyms](#species-synonyms).
 ## Species Synonyms
 ### Synonyms
 
-If there are commonly known synonymous names, for example, the species used to be classified under a different genus, the synonymous name(s) should be entered here (see also examples for entering a taxon under a synonymous name into a locality - last example)
+If there are commonly known synonymous names, for example, the species used to be classified under a different subfamily/tribe/genus, the synonymous name(s) should be entered here (see also examples for entering a taxon under a synonymous name into a locality - last example)
 
 Some taxonomic names also have several different spellings which all appear in the common literature. For example, _Lynx pardinus_ and _Lynx pardina_ are both commonly used for the same species, but only one of the names is correct (_Lynx pardinus_ is the original name) and the other should be entered as its synonym.
 
