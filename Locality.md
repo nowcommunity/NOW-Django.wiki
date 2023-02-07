@@ -160,8 +160,17 @@ Latitude and longitude can be given either in degrees, minutes and seconds (dms)
 ### Longitude
 
 Latitude and longitude can be given either in degrees, minutes and seconds (dms) or in degrees with decimals (dec). The user interface fills automatically corresponding dms or dec fields and its therefore not necessary to know the coordinates in both of the coordinate systems.
+
 ### Approximate Coordinates
 
+Yes/No
+
+### Paleoaltitude (m)
+
+The paleoaltitude in meters.
+
+**Allowed values:**
+* Currently set between -500 m to 9000 m.
 
 ## Locality
 ### Country
