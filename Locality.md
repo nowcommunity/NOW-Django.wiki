@@ -165,9 +165,9 @@ Latitude and longitude can be given either in degrees, minutes and seconds (dms)
 
 Yes/No
 
-### Paleoaltitude (m)
+### Altitude (m)
 
-The paleoaltitude in meters.
+The present-day altitude in meters.
 
 **Allowed values:**
 * Currently set between -500 m to 9000 m.
