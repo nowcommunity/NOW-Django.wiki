@@ -5,134 +5,14 @@ The primary assumption is that species already exist in the database, so before 
 | **Class** | The Linnean class to which the species belongs:  **Mammalia**. |
 | **Order**| The Linnean order to which the species belongs. |
 | **Family**| The Linnean family to which the species belongs. <br>**incertae sedis** when the family of the genus is not known <br>**indet.** when nothing but the order for this taxon is known <br>when there are any uncertainties in the assignment of the family for this genus, enter 'family attrib of genus uncertain' in the taxonomic status field <br>If the family is not known at data entry (a relatively common occurrence) the value **Findout** may be used. These species can be listed and updated later. <br>if there are any uncertainties in the family identification at a particular locality, enter 'family id uncertain' in the ID status field, genus and species should be indet. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
-| Order | The Linnean order to which the species belongs. |
+| **Tribe or Subfamily** | The Linnean subfamily or tribe to which the species belongs. <br>use the most meaningful rank between family and genus for the family in question <br>leave blank when tribes/subfamilies are not commonly used for the family in question <br>Enter **Findout** if tribes/subfamilies are commonly used for the family but it is not known to you Enter **Findout** <br>Enter **indet.** if a tribes/subfamilies are commonly used for this family but cannot be assigned for this taxon <br>leave blank when nothing but the order or family for this taxon is known |
+| **Genus** | The generic name of the species. <br>**indet.** when the genus of the species cannot be assigned (when the genus is indet., species must also be indet.) <br>**gen.** when the "species" belongs to a distinct but unnamed genus (when the genus is gen., species should usually be sp.) <br>when there are any uncertainties in the assignment of the genus for this species, enter _**'genus attrib of species uncertain'**_ in the taxonomic status field <br>if there are any uncertainties in the genus identification at a particular locality, enter _**'genus id uncertain'**_ in the ID status field, species should be indet. |
+| **Species** | The species epithet of the species. <br>**indet.** when the species of the taxon cannot be assigned (NOTE: indeterminate taxa are often referred to as 'sp.' in the literature but you should use 'indet.' for them in NOW) <br>**sp.** when the 'species' represents a distinct but unnamed species - when species is sp., the unique identifier must be completed <br>if there are any uncertainties in the species identification at a particular locality, enter _**'species id uncertain'**_ in the ID status field |
+| **Unique** | Makes the species entry unique. <br>usually left blank (automatically filled with '-') <br>**mandatory** when sp. in the species field: to indicate new, unnamed species, use _**'nov. Locality'**_, or _**'nov. Author'**_, or simply _**'Locality'**_ (Note: NEVER enter the names of new, unpublished taxa, as this will invalidate the name) <br>**subspecies** name if absolutely necessary (avoid using subspecies where possible or enter into the 'Additional Info' field when adding the species into a location). Subspecies can often be considered actual species by different authors – for example, _Canis palmidens_ appears in literature also as _Canis chicliensis palmidens_ – so it is good to also check whether the genus in question already has the same subspecies name as a species-level entry in the database. <br>may also be used to create informal subdivisions ('small', 'large') of taxa <br>Avoid using meaningless distinctions such as 1, 2 or A, B in the unique field, unless following a Locality name **even if thus given in the literature** |
+| **Taxonomic Status** | A taxonomic qualifier common to all occurrences of this taxon. Usually, the taxonomic status is blank. <br>Valid entries are: <br>family attrib of genus uncertain <br>genus attrib of species uncertain <br>informal species <br>species validity uncertain <br>taxonomic validity uncertain <br><br>_**'Species validity uncertain'**_ is used for taxa that belong to a specific genus but have an uncertain standing as separate species (often due to lack of knowledge). 'Taxonomic validity uncertain' indicates taxa that are most likely invalid, nomina dubia, listed only in very old literature, or chimaeras but still persist in literature sources as listed species. |
+| Taxonomic Comment | For most taxa, Taxonomic Comment should be left blank <br>This field is meant for additional, relevant taxonomic information that does not fit into the common database fields <br>Could be, for example, _**'Several subspecies recognized'**_ or _**'Possibly synonymous with Machairodus aphanistus'**_ **' validity uncertain'** should be chosen for **'Taxonomic status'**) <br><br>Taxonomic comments can only be added by taxonomic coordinators or NOW administrators, but you are very welcome to suggest relevant comments |
+| Synonym | If there are commonly known synonymous names, for example, the species used to be classified under a different genus, the synonymous name(s) should be entered here (see also examples for entering a taxon under a synonymous name into a locality - last example) <br>Some taxonomic names also have several different spellings which all appear in the common literature. For example, _Lynx pardinus_ and _Lynx pardina_ are both commonly used for the same species, but only one of the names is correct (_Lynx pardinus_ is the original name) and the other should be entered as its synonym <br>In any other (possible) synonymy cases, please contact Indrė Žliobaitė or Kari Lintulaakso before entering a new synonym into the database. |
 
-  </header>
-  <br>
-  <table class="w3-table-all now-table-all">
-    <thead>
-      <tr>
-        <th>Field</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr id="tab_Class">
-        <td><strong>Class</strong>
-        </td>
-        <td>
-          The Linnean class to which the species belongs:&nbsp; <strong>Mammalia</strong>.
-          <br>
-        </td>
-      </tr>
-      <tr id="tab_Order">
-        <td><strong>Order</strong></td>
-        <td>
-          The Linnean order to which the species belongs.
-        </td>
-      </tr>
-      <tr id="tab_Family">
-        <td><strong>Family</strong></td>
-        <td>
-          The Linnean family to which the species belongs.
-          <br>
-          <i class="fas fa-caret-right"></i> <strong>incertae sedis</strong> when the family of the genus is not known<br>
-          <i class="fas fa-caret-right"></i> <strong>indet.</strong> when nothing but the order for this taxon is known<br>
-          <i class="fas fa-caret-right"></i> when there are any uncertainties in the assignment of the family for this genus, enter 'family attrib of genus uncertain' in the taxonomic status fi****eld<br>
-          <i class="fas fa-caret-right"></i> If the family is not known at data entry (a relatively common occurrence) the value <strong>Findout</strong> may be used. These species can be listed and updated later.<br>
-          <i class="fas fa-caret-right"></i> if there are any uncertainties in the family identification at a particular locality, enter 'family id uncertain' in the ID status field, genus and species should be indet.<br>
-        </td>
-      </tr>
-      <tr id="tab_Tribe">
-        <td><strong>Tribe or Subfamily</strong></td>
-        <td>
-          The Linnean subfamily or tribe to which the species belongs.
-          <br>
-          <i class="fas fa-caret-right"></i> use the most meaningful rank between family and genus for the family in question<br>
-          <i class="fas fa-caret-right"></i> leave blank when tribes/subfamilies are not commonly used for the family in question<br>
-          <i class="fas fa-caret-right"></i> Enter <strong>Findout</strong> if tribes/subfamilies are commonly used for the family but it is not known to you<br>
-          <i class="fas fa-caret-right"></i> Enter <strong>Findout</strong> Enter <strong>indet.</strong> if a tribes/subfamilies are commonly used for this family but cannot be assigned for this taxon<br>
-          <i class="fas fa-caret-right"></i> leave blank when nothing but the order or family for this taxon is known<br>
-        </td>
-      </tr>
-      <tr id="tab_Genus">
-        <td><strong>Genus</strong></td>
-        <td>
-          The generic name of the species.
-          <br>
-          <i class="fas fa-caret-right"></i> <strong>indet.</strong> when the genus of the species cannot be assigned (when the genus is indet., species must also be indet.)<br>
-          <i class="fas fa-caret-right"></i> <strong>gen.</strong> when the "species" belongs to a distinct but unnamed genus (when the genus is gen., species should usually be sp.)<br>
-          <i class="fas fa-caret-right"></i> <strong></strong>when there are any uncertainties in the assignment of the genus for this species, enter 'genus attrib of species uncertain' in the taxonomic status field<br>
-          <i class="fas fa-caret-right"></i> if there are any uncertainties in the genus identification at a particular locality, enter 'genus id uncertain' in the ID status field, species should be indet.<br>
-        </td>
-      </tr>
-      <tr id="tab_Species">
-        <td><strong>Species</strong></td>
-        <td>
-          The species epithet of the species.
-          <br>
-          <i class="fas fa-caret-right"></i> <strong>indet.</strong> when the species of the taxon cannot be assigned (NOTE: indeterminate taxa are often referred to as 'sp.' in the literature but you should use 'indet.' for them in NOW)<br>
-          <i class="fas fa-caret-right"></i> <strong>sp.</strong> when the 'species' represents a distinct but unnamed species - when species is sp., the unique identifier must be completed<br>
-          <i class="fas fa-caret-right"></i> if there are any uncertainties in the species identification at a particular locality, enter 'species id uncertain' in the ID status field<br>
-        </td>
-      </tr>
-      <tr id="tab_Unique">
-        <td><strong>Unique</strong></td>
-        <td>
-          Makes the species entry unique.
-          <br>
-          <i class="fas fa-caret-right"></i> usually left blank (automatically filled with '-')<br>
-          <i class="fas fa-caret-right"></i> <strong>mandatory</strong> when sp. in the species field: to indicate new, unnamed species, use '<strong>nov. Locality</strong>', or '<strong>nov. Author</strong>', or simply '<strong>Locality</strong>' (Note: NEVER enter the names of new, unpublished taxa, as this will invalidate the name)<br>
-          <i class="fas fa-caret-right"></i> <strong>subspecies</strong> name if absolutely necessary (avoid using subspecies where possible or enter into the
-          '<strong>Additional Info</strong>' field when adding the species into a location). Subspecies can often be considered actual species by different authors
-          &ndash; for example, <i>Canis palmidens</i> appears in literature also as <i>Canis chicliensis palmidens</i> &ndash; so it is good to also check
-          whether the genus in question already has the same subspecies name as a species-level entry in the database.<br>
-          <i class="fas fa-caret-right"></i> may also be used to create informal subdivisions ('small', 'large') of taxa<br>
-          <i class="fas fa-caret-right"></i> Avoid using meaningless distinctions such as 1, 2 or A, B in the unique field, unless following a Locality name <strong>even if thus given in the literature</strong><br>
-        </td>
-      </tr>
-      <tr id="tab_Tax_status">
-        <td><strong>Taxonomic Status</strong></td>
-        <td>
-          A taxonomic qualifier common to all occurrences of this taxon. Usually, the taxonomic status is blank.
-          <br>
-          Valid entries are:
-          <br>
-          <i class="fas fa-caret-right"></i> family attrib of genus uncertain<br>
-          <i class="fas fa-caret-right"></i> genus attrib of species uncertain<br>
-          <i class="fas fa-caret-right"></i> informal species<br>
-          <i class="fas fa-caret-right"></i> species validity uncertain<br>
-          <i class="fas fa-caret-right"></i> taxonomic validity uncertain<br>
-          <br>
-          &#39;Species validity uncertain&#39; is used for taxa that belong to a specific genus but have an uncertain standing as separate species (often due to lack of knowledge). &#39;Taxonomic validity uncertain&#39; indicates taxa that are most likely invalid, nomina dubia, listed only in very old literature, or chimaeras but still persist in literature sources as listed species.
-        </td>
-      </tr>
-      <tr id="tab_Tax_comment">
-        <td><strong>Taxonomic Comment</strong></td>
-        <td>
-          <i class="fas fa-caret-right"></i> For most taxa, Taxonomic Comment should be left blank<br>
-          <i class="fas fa-caret-right"></i> This field is meant for additional, relevant taxonomic information that does not fit into the common database fields<br>
-          <i class="fas fa-caret-right"></i> Could be, for example, &#39;Several subspecies recognized&#39; or &#39;Possibly synonymous with Machairodus aphanistus&#39; &#39; validity uncertain&#39; should be chosen for &#39;Taxonomic status&#39;)<br>
-          <i class="fas fa-caret-right"></i> Taxonomic comments can only be added by taxonomic coordinators or NOW administrators, but you are very welcome to suggest relevant comments<br>
-        </td>
-      </tr>
-      <tr id="tab_Synonym">
-        <td><strong>Synonym</strong></td>
-        <td>
-          <i class="fas fa-caret-right"></i> If there are commonly known synonymous names, for example, the species used to be classified under a different genus, the synonymous name(s) should be entered here (see also <a href = "/now/species_at_localities/#SynTaxName">examples </a> for entering a taxon under a synonymous name into a locality - last example)<br>
-          <i class="fas fa-caret-right"></i> Some taxonomic names also have several different spellings which all appear in the common literature. For example, <i>Lynx pardinus</i> and <i>Lynx pardina</i> are both commonly used for the same species, but only one of the names is correct (<i>Lynx pardinus</i> is the original name) and the other should be entered as its synonym<br>
-          <i class="fas fa-caret-right"></i> In any other (possible) synonymy cases, please contact <a href="mailto:indre-dot-zliobaite-at-helsinki-dot-fi">Indr&#279; &#381;liobait&#279;</a> or <a href="mailto:kari-dot-lintulaakso-at-helsinki-dot-fi">Kari Lintulaakso</a> before entering a new synonym into the database.<br>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</section>
 <!-- End of Proper use of Taxonomic Fields -->
 <!-- Taxonomic Examples -->
 <section class="w3-container w3-responsive" id="TaxonomicExamples">
