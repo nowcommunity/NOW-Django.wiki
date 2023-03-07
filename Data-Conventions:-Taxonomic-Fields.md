@@ -76,9 +76,9 @@ The primary assumption is that species already exist in the database, so before 
           <i class="fas fa-caret-right"></i> usually left blank (automatically filled with '-')<br>
           <i class="fas fa-caret-right"></i> <strong>mandatory</strong> when sp. in the species field: to indicate new, unnamed species, use '<strong>nov. Locality</strong>', or '<strong>nov. Author</strong>', or simply '<strong>Locality</strong>' (Note: NEVER enter the names of new, unpublished taxa, as this will invalidate the name)<br>
           <i class="fas fa-caret-right"></i> <strong>subspecies</strong> name if absolutely necessary (avoid using subspecies where possible or enter into the
-          '<strong>Additional Info</strong>' field when adding the species into a location). Subspecies can often be considered as actual species by different authors
+          '<strong>Additional Info</strong>' field when adding the species into a location). Subspecies can often be considered actual species by different authors
           &ndash; for example, <i>Canis palmidens</i> appears in literature also as <i>Canis chicliensis palmidens</i> &ndash; so it is good to also check
-          whether the genus in question already has the same subspecies name as a species level entry in the database.<br>
+          whether the genus in question already has the same subspecies name as a species-level entry in the database.<br>
           <i class="fas fa-caret-right"></i> may also be used to create informal subdivisions ('small', 'large') of taxa<br>
           <i class="fas fa-caret-right"></i> Avoid using meaningless distinctions such as 1, 2 or A, B in the unique field, unless following a Locality name <strong>even if thus given in the literature</strong><br>
         </td>
@@ -250,7 +250,7 @@ The primary assumption is that species already exist in the database, so before 
         <tr>
           <td colspan="6">
             <br>
-            <strong>Situation:</strong> this material represents tribe Bovini, genus and species unknown
+            <strong>Situation:</strong> this material represents the tribe Bovini, genus and species unknown
           </td>
         </tr>
         <tr>
@@ -264,7 +264,7 @@ The primary assumption is that species already exist in the database, so before 
         <tr>
           <td colspan="6">
             <br>
-            <strong>Situation:</strong> cannot be assigned at the species-level e.g. insufficient fossil material
+            <strong>Situation:</strong> cannot be assigned at the species level e.g. insufficient fossil material
             <br>
             <strong>May appear in literature as:</strong> <i>Amphicyon</i> sp., <i>Amphicyon</i> indet.
           </td>
@@ -341,7 +341,7 @@ The primary assumption is that species already exist in the database, so before 
         <tr>
           <td colspan="6">
             <br>
-            <strong>Situation:</strong> a novel species in probably a novel genus from locality Candir
+            <strong>Situation:</strong> a novel species in probably a novel genus from the locality Candir
           </td>
         </tr>
         <tr>
