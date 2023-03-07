@@ -1,4 +1,18 @@
 The primary assumption is that species already exist in the database, so before creating a new species entry, always check whether the species is in the database already! If this is the case, please follow the instructions under [[Species at Localities|Data-Conventions:-Species-at-Localities]] for how to add the species to your desired location. However, if the species in question really is missing from the database, for example, it is a recently established species, from an area previously not included in the database, or an informal species, please follow the taxonomic conventions outlined below.
+
+| Field | Description |
+|-------|-------------|
+| **Class** | The Linnean class to which the species belongs:  **Mammalia**. |
+| **Order**| The Linnean order to which the species belongs. |
+| **Family**| The Linnean family to which the species belongs. <br>**incertae sedis** when the family of the genus is not known <br>**indet.** when nothing but the order for this taxon is known <br>when there are any uncertainties in the assignment of the family for this genus, enter 'family attrib of genus uncertain' in the taxonomic status field <br>If the family is not known at data entry (a relatively common occurrence) the value **Findout** may be used. These species can be listed and updated later. <br>if there are any uncertainties in the family identification at a particular locality, enter 'family id uncertain' in the ID status field, genus and species should be indet. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+| Order | The Linnean order to which the species belongs. |
+
   </header>
   <br>
   <table class="w3-table-all now-table-all">
@@ -30,7 +44,7 @@ The primary assumption is that species already exist in the database, so before 
           <br>
           <i class="fas fa-caret-right"></i> <strong>incertae sedis</strong> when the family of the genus is not known<br>
           <i class="fas fa-caret-right"></i> <strong>indet.</strong> when nothing but the order for this taxon is known<br>
-          <i class="fas fa-caret-right"></i> when there are any uncertainties in the assignment of the family for this genus, enter 'family attrib of genus uncertain' in the taxonomic status field<br>
+          <i class="fas fa-caret-right"></i> when there are any uncertainties in the assignment of the family for this genus, enter 'family attrib of genus uncertain' in the taxonomic status fi****eld<br>
           <i class="fas fa-caret-right"></i> If the family is not known at data entry (a relatively common occurrence) the value <strong>Findout</strong> may be used. These species can be listed and updated later.<br>
           <i class="fas fa-caret-right"></i> if there are any uncertainties in the family identification at a particular locality, enter 'family id uncertain' in the ID status field, genus and species should be indet.<br>
         </td>
