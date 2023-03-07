@@ -499,7 +499,7 @@ The primary assumption is that species already exist in the database, so before 
           <td>Stephanorhinus</td>
           <td>etruscus/hundsheimensis</td>
           <td>-</td>
-          <td>-</td>
+          <td>informal species</td>
         </tr>
       </tbody>
     </table>
