@@ -148,6 +148,8 @@ If there are commonly known synonymous names, for example, the species used to b
 
 Some taxonomic names also have several different spellings which all appear in the common literature. For example, _Lynx pardinus_ and _Lynx pardina_ are both commonly used for the same species, but only one of the names is correct (_Lynx pardinus_ is the original name) and the other should be entered as its synonym.
 
+**Note:** In NOW, the synonyms do not always have the same meaning as in zoological nomenclature. Therefore also some misspellings in the database are treated as synonyms.
+
 In any other (possible) synonymy cases, please contact Indrė Žliobaitė or Kari Lintulaakso before entering a new synonym into the database.
 
 [Top](#species)
