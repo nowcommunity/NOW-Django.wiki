@@ -2,8 +2,6 @@
 
 # Export and Maps
 
-**NOTE**: Some browsers (old versions of Internet Explorer and possibly others) have some functional issues with the Export and Border Map functions. If you encounter any problems, please try using a different browser, and/or updating Java and FlashPlayer on your computer. The basic Export function (all localities) and Google Maps should work on all computers and browsers regardless.
-
 ## Export
 If you encounter problems with the User interface, please clear your browser cache.
 
